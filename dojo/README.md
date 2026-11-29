@@ -15,5 +15,6 @@ shows the next stage after the clear; `setup_screen` shows the stage being set u
 placed on the grid from tile spacing.
 
 Every selected board has five units of the dojo's element with unique families, and each stage has exactly
-one selected formation. Lightning Dojo 2 uses ~Nic's July 19, 2026 post because no newer complete reference
+one primary formation. Records with `"alternative": true` add an extra card (labelled "Alternative") for
+stages that already have a primary formation; Water Dojo 7 has Layios's T4 Cribking, Morphanessa and Frostluna lineup. Lightning Dojo 2 uses ~Nic's July 19, 2026 post because no newer complete reference
 was found; all other sources were posted after August 27, 2026. Outcomes are author-reported, not tested in game.
