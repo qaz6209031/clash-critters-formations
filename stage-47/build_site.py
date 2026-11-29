@@ -658,6 +658,7 @@ DOJO_STRINGS = {
         "dojo_h1": "{element} Dojo Formations",
         "dojo_board_aria": "{element} Dojo {stage}: 3 by 4 formation, top row is the front",
         "og_alt_dojo": "{element} Dojo Clash of Critters formations preview",
+        "dojo_alternative": "Alternative",
     },
     "zh-hant": {
         "dojo_nav": "道場",
@@ -675,6 +676,7 @@ DOJO_STRINGS = {
         "dojo_h1": "{element}道場陣容",
         "dojo_board_aria": "{element}道場 {stage}：3×4 陣容，最上排為前排",
         "og_alt_dojo": "塔塔冒險隊 {element}道場陣容預覽",
+        "dojo_alternative": "替代陣容",
     },
     "ko": {
         "dojo_nav": "도장",
@@ -692,6 +694,7 @@ DOJO_STRINGS = {
         "dojo_h1": "{element} 도장 편성",
         "dojo_board_aria": "{element} 도장 {stage}: 3×4 편성, 맨 위 줄이 전열",
         "og_alt_dojo": "Clash of Critters {element} 도장 편성 미리보기",
+        "dojo_alternative": "대체 편성",
     },
     "vi": {
         "dojo_nav": "Võ đường",
@@ -709,6 +712,7 @@ DOJO_STRINGS = {
         "dojo_h1": "Đội hình Võ đường {element}",
         "dojo_board_aria": "Võ đường {element} {stage}: đội hình 3×4, hàng trên cùng là hàng đầu",
         "og_alt_dojo": "Xem trước đội hình Võ đường {element} Clash of Critters",
+        "dojo_alternative": "Đội hình thay thế",
     },
 }
 for _lang, _extra in DOJO_STRINGS.items():
@@ -1262,13 +1266,16 @@ def render_dojo_card(group: dict, lang: str, is_first: bool) -> str:
     posted_label = S["posted_on"].format(date=posted_date)
     poster = (f'<a href="{html.escape(group["source_message_url"], quote=True)}" target="_blank" '
               f'rel="noopener noreferrer">{html.escape(group["display_name"])}</a>')
+    alternative = group.get("alternative", False)
+    badge = f'<span class="level">{html.escape(S["dojo_alternative"])}</span>' if alternative else ''
     return (
         f'<article class="stage dojo-card" id="{group["card_id"]}" data-dojo="{element}" data-floor="{group["floor"]}" '
         f'data-formation-id="{group["formation_id"]}" data-stages="{",".join(str(n) for n in group["numbers"])}" '
-        f'data-posted-at="{html.escape(group["posted_at"], quote=True)}">'
+        + ('data-alternative="true" ' if alternative else '')
+        + f'data-posted-at="{html.escape(group["posted_at"], quote=True)}">'
         f'<h3 class="stage-title"><a href="{html.escape(group["source_message_url"], quote=True)}" target="_blank" '
         f'rel="noopener noreferrer" title="{html.escape(S["discord_link_title"], quote=True)}">{stage}</a>'
-        f'<span class="card-meta"><time class="posted" datetime="{html.escape(group["posted_at"], quote=True)}" '
+        f'<span class="card-meta">{badge}<time class="posted" datetime="{html.escape(group["posted_at"], quote=True)}" '
         f'title="{html.escape(posted_label, quote=True)}">{html.escape(posted_date)}</time></span></h3>'
         f'<p class="poster">{S["posted_by"]} {poster}</p>'
         f'<div class="board dojo-board" role="group" aria-label="{board_aria}">{"".join(cells_html)}</div></article>')
@@ -1799,15 +1806,18 @@ def build() -> None:
         assert all(count == 1 for count in families.values()), (mid, families)
         if not record.get("selected_for_website", True):
             continue
-        for n in numbers:
-            dojo_coverage[(element, floor, n)] += 1
+        # An alternative card shows a second lineup for stages that already have a primary one.
+        alternative = bool(record.get("alternative"))
+        if not alternative:
+            for n in numbers:
+                dojo_coverage[(element, floor, n)] += 1
         formation_id = f"{mid}:dojo-{element}-{floor}-{record['image_index']}"
         signature = json.dumps([(u["position"], u["form_id"]) for u in lineup], separators=(",", ":"))
         dojo_records.append({**record, "formation_id": formation_id, "lineup": lineup,
                              "formation_hash": hashlib.sha256(signature.encode()).hexdigest(),
                              "outcome_basis": "Author-reported clear; not independently tested in game."})
-        group = dojo_groups.setdefault((element, floor, dojo_records[-1]["formation_hash"]), {
-            "element": element, "floor": floor, "board": board, "numbers": [],
+        group = dojo_groups.setdefault((element, floor, alternative, dojo_records[-1]["formation_hash"]), {
+            "element": element, "floor": floor, "board": board, "numbers": [], "alternative": alternative,
             "formation_id": formation_id, "source_message_url": record["source_message_url"],
             "display_name": record["display_name"], "posted_at": record["posted_at"],
         })
@@ -1817,10 +1827,11 @@ def build() -> None:
     duplicated = [key for key, count in dojo_coverage.items() if count > 1]
     assert not duplicated, f"More than one selected dojo formation for {duplicated}"
     dojo_floor_groups: dict[str, dict[int, list[dict]]] = {element: {} for element in DOJO_ELEMENTS}
-    for group in sorted(dojo_groups.values(), key=lambda g: (DOJO_ELEMENTS.index(g["element"]), g["floor"], g["numbers"][0])):
+    for group in sorted(dojo_groups.values(), key=lambda g: (DOJO_ELEMENTS.index(g["element"]), g["floor"], g["numbers"][0], g["alternative"])):
         element, floor = group["element"], group["floor"]
+        assert not group["alternative"] or all((element, floor, n) in dojo_coverage for n in group["numbers"]), group["formation_id"]
         group["stage_label"] = stage_label(group["numbers"], floor)
-        group["card_id"] = f"dojo-{element}-{floor}-{group['numbers'][0]}"
+        group["card_id"] = f"dojo-{element}-{floor}-{group['numbers'][0]}" + ("-alt" if group["alternative"] else "")
         group["cells"] = [(r, c, key) for r, row in enumerate(group["board"], 1) for c, key in enumerate(row, 1)]
         for row in group["board"]:
             for key in row:
@@ -1836,8 +1847,9 @@ def build() -> None:
         "description": "Badge Dojo formations for Water, Fire, Grass, Rock and Lightning Dojo 1–7. Boards have 4 rows (front to rear) and 3 columns (left to right).",
         "collection_method": "Authenticated Discord website, read-only browser inspection of posts found with element dojo searches.",
         "catalog_reference": {"url": CATALOG["source_url"], "version": CATALOG["source_version"]},
-        "selection_policy": "One selected formation per dojo stage, preferring posts after August 27, 2026 that cover a whole floor or the author's explicit stage list. Lightning Dojo 2 uses a July 19 post because no newer complete reference was found.",
-        "stages": [{"stage": f"{element}-{floor}-{n}", "formation_id": record["formation_id"]}
+        "selection_policy": "One primary formation per dojo stage, plus optional owner-requested alternative cards, preferring posts after August 27, 2026 that cover a whole floor or the author's explicit stage list. Lightning Dojo 2 uses a July 19 post because no newer complete reference was found.",
+        "stages": [{"stage": f"{element}-{floor}-{n}", "formation_id": record["formation_id"],
+                    **({"alternative": True} if record.get("alternative") else {})}
                    for record in dojo_records for element, floor in [(record["element"], record["floor"])]
                    for n in record["website_stage_numbers"]],
         "unavailable_stages": [f"{e}-{f}-{n}" for e in DOJO_ELEMENTS for f in DOJO_FLOORS for n in range(1, 11)

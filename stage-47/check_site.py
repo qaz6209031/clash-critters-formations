@@ -263,13 +263,15 @@ def main() -> None:
             text = page.read_text()
             if f'href="{LANG_INFO[lang]["prefix"]}/dojo/{element}/"' not in home_text:
                 fail(f"{lang}: home page missing link to {element} dojo")
-            ids = re.findall(r'<article class="stage dojo-card" id="(dojo-([a-z]+)-(\d)-(\d+))"', text)
+            ids = re.findall(r'<article class="stage dojo-card" id="(dojo-([a-z]+)-(\d)-(\d+)(?:-alt)?)"', text)
             if len({i for i, *_ in ids}) != len(ids):
                 fail(f"{page.relative_to(SITE)}: duplicate dojo card ids")
             if any(e != element for _, e, _, _ in ids):
                 fail(f"{page.relative_to(SITE)}: dojo card from another element")
             stages = set()
-            for floor, attr in re.findall(r'data-dojo="[a-z]+" data-floor="(\d)"[^>]*?data-stages="([\d,]+)"', text):
+            for floor, attr, alt in re.findall(r'data-dojo="[a-z]+" data-floor="(\d)"[^>]*?data-stages="([\d,]+)" (data-alternative="true" )?', text):
+                if alt:
+                    continue
                 for n in attr.split(","):
                     if (floor, n) in stages:
                         fail(f"{page.relative_to(SITE)}: dojo stage {floor}-{n} appears twice")

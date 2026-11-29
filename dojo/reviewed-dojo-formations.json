@@ -994,6 +994,61 @@
     "selected_for_website": true
   },
   {
+    "element": "water",
+    "floor": 7,
+    "website_stage_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "source_message_id": "1572102938279551116",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1572102938279551116/1572102938279551116",
+    "source_thread_id": "1572102938279551116",
+    "source_thread": "Layios water dojo 7 (T4 crab, ice cat and butterfly)",
+    "display_name": "Layios",
+    "posted_at": "2026-11-17T04:15:48.746Z",
+    "image_index": 0,
+    "capture_type": "setup_screen",
+    "screenshot_displayed_stage": "7-10",
+    "grid": {
+      "rows": 4,
+      "columns": 3,
+      "orientation": "Rows front (nearest the enemy) to rear; columns left to right."
+    },
+    "board": [
+      [
+        "cribking",
+        "boldclaw",
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        "seaswirl",
+        "morphanessa",
+        "frostluna:glitter"
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "notes": "Alternative lineup added at the owner's request (November 29, 2026): T4 Cribking, Morphanessa and Frostluna (glitter) with Seaswirl T3 and Boldclaw T2. Author caption: 7-1 to 7-10. Rows read from the floor tiles of the 7-10 setup screenshot.",
+    "selected_for_website": true,
+    "alternative": true
+  },
+  {
     "element": "fire",
     "floor": 1,
     "website_stage_numbers": [
