@@ -623,6 +623,16 @@ REPORT_STRINGS = {
 for _lang, _extra in REPORT_STRINGS.items():
     STRINGS[_lang].update(_extra)
 
+# Switch between a stage's primary lineup and an owner-requested alternative.
+LINEUP_TOGGLE_STRINGS = {
+    "en": {"lineup_next_aria": "Show lineup {n} of {total}"},
+    "zh-hant": {"lineup_next_aria": "顯示第 {n} 個陣容（共 {total} 個）"},
+    "ko": {"lineup_next_aria": "{total}개 중 {n}번째 편성 보기"},
+    "vi": {"lineup_next_aria": "Xem đội hình {n}/{total}"},
+}
+for _lang, _extra in LINEUP_TOGGLE_STRINGS.items():
+    STRINGS[_lang].update(_extra)
+
 # Posted date shown under the level on each card. Dates use the same
 # America/Los_Angeles day as the publication cutoffs.
 POSTED_DATE_STRINGS = {
@@ -972,7 +982,7 @@ def breadcrumb_jsonld(lang: str, chapter: int) -> str:
 def itemlist_jsonld(lang: str, chapter: int, group_list: list[dict]) -> str:
     url = SITE_URL + page_path(lang, "chapter", chapter)
     items = [{"@type": "ListItem", "position": i + 1, "name": group["stage_label"], "url": f'{url}#{group["card_id"]}'}
-              for i, group in enumerate(group_list)]
+              for i, group in enumerate(g for g in group_list if not g["alternative"])]
     data = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": items}
     return jsonld_script(data)
 
@@ -1120,6 +1130,10 @@ REPORT_FLAG_SVG = ('<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stro
                    'stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>')
 
 
+LINEUP_ARROW_SVG = ('<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3l5 5-5 5" '
+                    'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
 def render_card(group: dict, lang: str, is_first: bool) -> str:
     S = STRINGS[lang]
     chapter = group["chapter"]
@@ -1145,11 +1159,21 @@ def render_card(group: dict, lang: str, is_first: bool) -> str:
     board_aria = html.escape(S["board_aria"].format(stage=stage), quote=True)
     posted_date = format_posted_date(group["posted_at_min"], lang)
     posted_label = S["posted_on"].format(date=posted_date)
+    alternative_id, primary_id = group.get("alternative_card_id"), group.get("primary_card_id")
+    toggle = ""
+    if alternative_id or primary_id:
+        # One arrow button flips between the primary card and its alternative.
+        current, target = (2, 1) if primary_id else (1, 2)
+        aria = S["lineup_next_aria"].format(n=target, total=2)
+        toggle = (f'<button type="button" class="lineup-next" data-show="{primary_id or alternative_id}" '
+                  f'aria-label="{html.escape(aria, quote=True)}" title="{html.escape(aria, quote=True)}">'
+                  f'<span>{current}/2</span>{LINEUP_ARROW_SVG}</button>')
     return (
         f'<article class="stage" id="{card_id}" data-chapter="{chapter}" '
         f'data-formation-id="{group["formation_id"]}" data-source-message-ids="{group["source_ids_attr"]}" '
         f'data-stages="{",".join(str(n) for n in sorted(set(group["numbers"])))}" '
-        f'data-posted-at="{html.escape(group["posted_at_min"], quote=True)}">'
+        + ('data-alternative="true" hidden ' if primary_id else '')
+        + f'data-posted-at="{html.escape(group["posted_at_min"], quote=True)}">'
         f'<h2 class="stage-title"><a href="{source["source_message_url"]}" target="_blank" rel="noopener noreferrer" '
         f'title="{html.escape(S["discord_link_title"], quote=True)}">{stage}</a>'
         f'<span class="card-meta">'
@@ -1160,7 +1184,7 @@ def render_card(group: dict, lang: str, is_first: bool) -> str:
         f'<p class="poster">{S["posted_by"]} {group["poster_links"]}</p>'
         f'<div class="board" role="group" aria-label="{board_aria}">{"".join(cells_html)}</div>'
         f'<div class="report"><button type="button" class="report-btn" aria-expanded="false">'
-        f'{REPORT_FLAG_SVG}<span>{html.escape(S["report_button"])}</span></button></div></article>')
+        f'{REPORT_FLAG_SVG}<span>{html.escape(S["report_button"])}</span></button>{toggle}</div></article>')
 
 
 def count_spans(fmt: str, cards: int, stages: int) -> str:
@@ -1494,6 +1518,9 @@ def build() -> None:
         assert len(set(website_numbers)) == len(website_numbers), source["id"]
         assert set(website_numbers) <= set(caption_numbers), source["id"]
         selected = selected and bool(website_numbers)
+        # An alternative is a second lineup for stages that already have a primary one;
+        # it is shown behind a toggle and does not count as stage coverage.
+        alternative = bool(reviewed.get("alternative"))
         formation_id = (f'{source["id"]}:chapter-{chapter}'
                         if SOURCE_RECORD_COUNTS[source["id"]] > 1 else source["id"])
         if reviewed.get("image_index"):
@@ -1582,6 +1609,8 @@ def build() -> None:
         })
         if "deployed_count" in reviewed:
             formations[-1]["deployed_count"] = reviewed["deployed_count"]
+        if alternative:
+            formations[-1]["alternative"] = True
         if "caption_stage_numbers_original" in reviewed:
             formations[-1]["caption_stage_numbers_original"] = reviewed["caption_stage_numbers_original"]
         if "source_image_number" in reviewed:
@@ -1603,7 +1632,7 @@ def build() -> None:
                 for message_id in reviewed["supporting_message_ids"]]
         if not formations[-1]["selected_for_website"]:
             continue
-        for n in website_numbers:
+        for n in website_numbers if not alternative else []:
             stage = f"{chapter}-{n}"
             stages.append({"stage": stage, "formation_id": formation_id, "tatari_level": level, "level_from_reconstruction": recreated})
         blocks = {}
@@ -1614,8 +1643,8 @@ def build() -> None:
                              "; " + reviewed["tatari_level_basis"] if "tatari_level_basis" in reviewed else
                              " in the post-clear screenshot")
         for block, numbers in blocks.items():
-            group = groups.setdefault((chapter, block, formations[-1]["formation_hash"]), {
-                "chapter": chapter, "formation_id": formation_id,
+            group = groups.setdefault((chapter, block, alternative, formations[-1]["formation_hash"]), {
+                "chapter": chapter, "formation_id": formation_id, "alternative": alternative,
                 "board": board, "numbers": [], "source": source, "levels": set(),
                 "posters": {}, "level_notes": [], "source_ids": [], "posted_at": [],
                 "formation_hash": formations[-1]["formation_hash"],
@@ -1630,10 +1659,10 @@ def build() -> None:
                 group["level_notes"].append(reviewed["notes"])
 
     stages.sort(key=lambda stage: tuple(map(int, stage["stage"].split("-"))))
-    ordered_groups = sorted(groups.values(), key=lambda group: (group["chapter"], min(group["numbers"])))
+    ordered_groups = sorted(groups.values(), key=lambda group: (group["chapter"], min(group["numbers"]), group["alternative"]))
     assert len({formation["formation_id"] for formation in formations}) == len(formations), "Duplicate formation IDs"
     for chapter in [30, *range(32, 40), *range(50, 74)]:
-        chapter_groups = [group for group in ordered_groups if group["chapter"] == chapter]
+        chapter_groups = [group for group in ordered_groups if group["chapter"] == chapter and not group["alternative"]]
         available = {int(stage["stage"].split("-")[1]) for stage in stages
                      if stage["stage"].startswith(f"{chapter}-")}
         expected_blocks = [numbers for decade in range(0, 80, 10)
@@ -1656,6 +1685,7 @@ def build() -> None:
         previous = merged_groups[-1] if merged_groups else None
         if (previous and previous["chapter"] == group["chapter"]
                 and previous["formation_hash"] == group["formation_hash"]
+                and previous["alternative"] == group["alternative"]
                 and max(previous["numbers"]) + 1 == min(group["numbers"])):
             previous["numbers"].extend(group["numbers"])
             previous["source_ids"].extend(group["source_ids"])
@@ -1671,7 +1701,7 @@ def build() -> None:
     for group in ordered_groups:
         chapter = group["chapter"]
         group["stage_label"] = stage_label(group["numbers"], chapter)
-        group["card_id"] = f"stage-{chapter}-{min(group['numbers'])}"
+        group["card_id"] = f"stage-{chapter}-{min(group['numbers'])}" + ("-alt" if group["alternative"] else "")
         cell_sprites = []
         for r, row in enumerate(group["board"], 1):
             for c, key in enumerate(row, 1):
@@ -1693,6 +1723,22 @@ def build() -> None:
         group["source_ids_attr"] = ",".join(dict.fromkeys(group["source_ids"]))
         group["posted_at_min"] = min(group["posted_at"],
                                       key=lambda timestamp: datetime.fromisoformat(timestamp.replace("Z", "+00:00")))
+
+    # Pair each alternative with the primary card covering the same stages and place it right after.
+    alternatives_by_primary = {}
+    for group in ordered_groups:
+        if not group["alternative"]:
+            continue
+        primary = next((g for g in ordered_groups if g["chapter"] == group["chapter"] and not g["alternative"]
+                        and set(group["numbers"]) == set(g["numbers"])), None)
+        assert primary and primary["card_id"] not in alternatives_by_primary, (
+            f'{group["formation_id"]}: an alternative needs exactly one primary card with the same stages')
+        primary["alternative_card_id"] = group["card_id"]
+        group["primary_card_id"] = primary["card_id"]
+        alternatives_by_primary[primary["card_id"]] = group
+    ordered_groups = [card for group in ordered_groups if not group["alternative"]
+                      for card in (group, *([alternatives_by_primary[group["card_id"]]]
+                                            if group["card_id"] in alternatives_by_primary else []))]
 
     for chapter_number in {group["chapter"] for group in ordered_groups}:
         ids = [group["card_id"] for group in ordered_groups if group["chapter"] == chapter_number]
@@ -1779,7 +1825,7 @@ def build() -> None:
         group_list = chapter_groups_map.get(number, [])
         levels = chapter_levels.get(number, [])
         chapter_stats[number] = {
-            "cards": len(group_list),
+            "cards": sum(not group["alternative"] for group in group_list),
             "stages": chapter_stage_count.get(number, 0),
             "level_min": min(levels) if levels else None,
             "level_max": max(levels) if levels else None,
@@ -1900,7 +1946,7 @@ def build() -> None:
         shutil.copyfile(path, site / "sprites" / f"{sprite_id}.png")
 
     total_chapters = len(CHAPTERS)
-    total_cards = len(ordered_groups)
+    total_cards = sum(not group["alternative"] for group in ordered_groups)
     total_stages = len(stages)
     render_og_image(site / "og" / "home.png", "Critter Formations", "Clash of Critters Formations",
                      f"{total_chapters} chapters · {total_cards} cards · {total_stages} stages")

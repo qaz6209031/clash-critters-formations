@@ -280,10 +280,15 @@
     .poster a:active { color: var(--color-blue-deep); }
     .board { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-2xs); margin: 0 var(--space-sm) var(--space-sm); padding: var(--space-xs); border-radius: var(--radius-stock); background: var(--grain), var(--board); box-shadow: inset 0 2px 0 color-mix(in oklab, var(--color-ink) 10%, transparent); }
     .board.dojo-board { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .stage[hidden] { display: none; }
+    .lineup-next { flex-shrink: 0; display: inline-flex; align-items: center; gap: var(--space-3xs); min-height: 44px; padding: 0 var(--space-xs) 0 var(--space-sm); border: 0; border-radius: var(--radius-pill); background: var(--level-bg); color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-snap); }
+    .lineup-next svg { width: 16px; height: 16px; }
+    .lineup-next:hover { background: color-mix(in oklab, var(--color-accent-3) 22%, var(--color-card)); }
     .cell { aspect-ratio: 1; min-width: 0; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-cell); background: var(--cell-a); }
     .cell:nth-child(even) { background: var(--cell-b); }
     .cell img { width: 100%; height: 100%; object-fit: contain; user-select: none; }
-    .report { margin-top: auto; padding: 0 var(--space-sm) var(--space-sm); }
+    .report { margin-top: auto; padding: 0 var(--space-sm) var(--space-sm); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-xs); }
+    .report > .report-form, .report > .report-thanks { flex-basis: 100%; }
     .report-btn { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-sm); border: 0; border-radius: var(--radius-pill); background: none; color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-snap), color var(--dur-micro) var(--ease-snap); }
     .report-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
     .report-btn:hover, .report-btn[aria-expanded="true"] { background: color-mix(in oklab, var(--color-accent-3) 18%, var(--color-card)); color: var(--color-ink); }
@@ -726,6 +731,32 @@
             openForm(card);
           });
         });
+      }
+
+      // Primary/alternative lineup: an arrow button swaps the two cards in place.
+      var showLineup = function (target, current) {
+        current.hidden = true;
+        target.hidden = false;
+      };
+      Array.prototype.forEach.call(document.querySelectorAll('.lineup-next'), function (button) {
+        button.addEventListener('click', function () {
+          var current = button.closest('.stage');
+          var target = document.getElementById(button.getAttribute('data-show'));
+          if (!target || !current) return;
+          showLineup(target, current);
+          var next = target.querySelector('.lineup-next');
+          if (next) next.focus();
+          gaEvent('lineup_toggle', { chapter: CFG.chapter, card: target.id, language: CFG.lang });
+        });
+      });
+      var hashCard = window.location.hash.length > 1 && document.getElementById(window.location.hash.slice(1));
+      if (hashCard && hashCard.hidden && hashCard.classList.contains('stage')) {
+        var mainButton = hashCard.querySelector('.lineup-next');
+        var mainCard = mainButton && document.getElementById(mainButton.getAttribute('data-show'));
+        if (mainCard) {
+          showLineup(hashCard, mainCard);
+          hashCard.scrollIntoView();
+        }
       }
 
       chapterSelect.addEventListener('change', function () {
