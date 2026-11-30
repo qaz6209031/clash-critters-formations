@@ -5217,5 +5217,70 @@
     "replaces_website_source_message_ids": [
       "1563042850218836038"
     ]
+  },
+  {
+    "source_message_id": "1564722871165653042",
+    "stage_start": 70,
+    "stage_end": 70,
+    "caption_stage_numbers": [
+      70
+    ],
+    "website_stage_numbers": [
+      70
+    ],
+    "screenshot_displayed_stage": "25-71",
+    "screenshot_enemy_level": null,
+    "tatari_level": 475,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lv475",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from link stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "boldclaw",
+        "rubblet",
+        "rockfu",
+        "manteeny",
+        "zappur"
+      ],
+      [
+        null,
+        "cheerspring",
+        "gibber",
+        "synthhog",
+        "voltfawn"
+      ],
+      [
+        "frostnip",
+        "tideon",
+        "ripplewing",
+        "blueflick",
+        "solaflora"
+      ],
+      [
+        null,
+        null,
+        "humbleetle",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage. Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Rubblet wears a scarf costume and Blueflick a hat; catalog standard models are shown.",
+    "stage_assignment_basis": "Author's caption; only the frequently reported stage is shown as an alternative.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newest lower-level clear found that differs from the current lineup."
   }
 ]

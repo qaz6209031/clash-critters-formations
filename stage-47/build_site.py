@@ -1680,8 +1680,9 @@ def build() -> None:
 
     # Show one card when neighbouring stages use the identical board (for example a boss
     # stage and the block after it), instead of splitting it at the block boundary.
+    # Alternatives are merged among themselves so they never split two mergeable primary cards.
     merged_groups = []
-    for group in ordered_groups:
+    for group in sorted(ordered_groups, key=lambda g: g["alternative"]):
         previous = merged_groups[-1] if merged_groups else None
         if (previous and previous["chapter"] == group["chapter"]
                 and previous["formation_hash"] == group["formation_hash"]
