@@ -1934,5 +1934,73 @@
     "website_stage_numbers": [
       80
     ]
+  },
+  {
+    "source_message_id": "1574342414200610826",
+    "stage_start": 80,
+    "stage_end": 80,
+    "caption_stage_numbers": [
+      80
+    ],
+    "screenshot_displayed_stage": "16-1",
+    "screenshot_enemy_level": 409,
+    "tatari_level": 266,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "Lvl 266",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "No separate creator is credited; the visible posting author is preserved. The author thanks yangHGI in a follow-up message.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        "stalkerix",
+        "ringtail",
+        "blitzmane",
+        "voltling"
+      ],
+      [
+        null,
+        null,
+        "turtuff",
+        "cheerlet",
+        null
+      ],
+      [
+        "blueflick",
+        "waveflutter",
+        "rockwu",
+        "sparkdoe",
+        "humbleetle"
+      ],
+      [
+        "bubbit",
+        "frugling",
+        "rockhog",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "cluckeroo",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for 15-80 after a visitor reported the primary lineup no longer works. Occupied cells and forms were matched to the planner catalog from the post-clear screenshot (16-1). Ringtail wears a box costume and Sparkdoe a suit-and-tie costume; both are shown with the catalog's standard models. The author says the clear took about 20 minutes of retries with the same formation.",
+    "stage_assignment_basis": "Only explicitly captioned stages are claimed. The screenshot’s displayed stage is retained separately; no extra cleared stage is inferred.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "Owner-requested alternative card shown behind a toggle on the primary 15-80 card; newest and lowest-level (266) 15-80 clear found on November 30, 2026.",
+    "caption_stage_numbers_original": [
+      80
+    ],
+    "website_stage_numbers": [
+      80
+    ]
   }
 ]

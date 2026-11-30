@@ -37,7 +37,7 @@ NODE_AVAILABLE = node_available()
 if not NODE_AVAILABLE:
     warnings.append("node not found on PATH; skipping inline <script> syntax checks")
 
-CARD_ID_RE = re.compile(r'<article class="stage" id="(stage-(\d+)-(\d+))"')
+CARD_ID_RE = re.compile(r'<article class="stage" id="(stage-(\d+)-(\d+)(?:-alt)?)"')
 SCRIPT_RE = re.compile(r"<script([^>]*)>(.*?)</script>", re.DOTALL)
 CANONICAL_RE = re.compile(r'<link rel="canonical" href="([^"]+)">')
 H1_RE = re.compile(r"<h1\b([^>]*)>(.*?)</h1>", re.DOTALL)
@@ -238,11 +238,16 @@ def main() -> None:
             for card_id, chapter_str, _ in card_ids:
                 if int(chapter_str) != number:
                     fail(f"{page.relative_to(SITE)}: card id {card_id} chapter mismatch")
-            total_cards[lang] += len(card_ids)
+            # Alternative lineups are hidden behind a toggle on their primary card.
+            alt_ids = [card_id for card_id in ids_only if card_id.endswith("-alt")]
+            for alt_id in alt_ids:
+                if f'data-show="{alt_id}"' not in text or f'data-show="{alt_id[:-4]}"' not in text:
+                    fail(f"{page.relative_to(SITE)}: {alt_id} needs a lineup toggle")
+            total_cards[lang] += len(card_ids) - len(alt_ids)
             if text.count('class="report-btn"') != len(card_ids):
                 fail(f"{page.relative_to(SITE)}: every card needs one \"can't pass\" report button")
             for card_id, card_chapter, first_stage, stages_attr in re.findall(
-                    r'<article class="stage" id="(stage-(\d+)-(\d+))"[^>]*?data-stages="([\d,]+)"', text):
+                    r'<article class="stage" id="(stage-(\d+)-(\d+)(?:-alt)?)"[^>]*?data-stages="([\d,]+)"', text):
                 if stages_attr.split(",")[0] != first_stage:
                     fail(f"{page.relative_to(SITE)}: {card_id} data-stages should start at its first stage")
 

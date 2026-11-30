@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-11-30",
+    "en": [
+      "15-80: added an alternative Lv.266 lineup with no T4s (marchu). Use the Main / Alternative switch on the 15-80 card."
+    ],
+    "zh-hant": [
+      "15-80：新增等級 266、不需 T4 的替代陣容（marchu）。在 15-80 卡片上用「主要陣容／替代陣容」按鈕切換。"
+    ],
+    "ko": [
+      "15-80: T4 없이 Lv.266으로 깬 대체 편성을 추가했습니다 (marchu). 15-80 카드의 기본 편성 / 대체 편성 버튼으로 전환하세요."
+    ],
+    "vi": [
+      "15-80: thêm đội hình thay thế Lv.266 không cần T4 (marchu). Dùng nút Đội hình chính / Đội hình thay thế trên thẻ 15-80 để chuyển."
+    ]
+  },
+  {
     "date": "2026-11-29",
     "en": [
       "Water Dojo 7: added an alternative lineup for 7-1 – 7-10 with T4 Cribking, Morphanessa and Frostluna (Layios)."
