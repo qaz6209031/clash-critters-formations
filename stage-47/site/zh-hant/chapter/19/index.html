@@ -282,19 +282,18 @@
     .board { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-2xs); margin: 0 var(--space-sm) var(--space-sm); padding: var(--space-xs); border-radius: var(--radius-stock); background: var(--grain), var(--board); box-shadow: inset 0 2px 0 color-mix(in oklab, var(--color-ink) 10%, transparent); }
     .board.dojo-board { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .stage[hidden] { display: none; }
-    .poster.with-toggle { display: flex; align-items: center; justify-content: space-between; gap: var(--space-xs); }
-    .lineup-next { flex-shrink: 0; display: inline-flex; align-items: center; gap: var(--space-3xs); margin-block: -8px; min-height: 36px; padding: 0 var(--space-xs) 0 var(--space-sm); border: 0; border-radius: var(--radius-pill); background: var(--level-bg); color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-snap); }
+    .lineup-next { flex-shrink: 0; display: inline-flex; align-items: center; gap: var(--space-3xs); min-height: 44px; padding: 0 var(--space-xs) 0 var(--space-sm); border: 0; border-radius: var(--radius-pill); background: var(--level-bg); color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-snap); }
     .lineup-next svg { width: 16px; height: 16px; }
     .lineup-next:hover { background: color-mix(in oklab, var(--color-accent-3) 22%, var(--color-card)); }
     .cell { aspect-ratio: 1; min-width: 0; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-cell); background: var(--cell-a); }
     .cell:nth-child(even) { background: var(--cell-b); }
     .cell img { width: 100%; height: 100%; object-fit: contain; user-select: none; }
-    .report { margin-top: auto; padding: 0 var(--space-sm) var(--space-sm); }
+    .report { margin-top: auto; padding: 0 var(--space-sm) var(--space-sm); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--space-xs); }
+    .report > .report-form, .report > .report-thanks { flex-basis: 100%; }
     .report-btn { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-sm); border: 0; border-radius: var(--radius-pill); background: none; color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-snap), color var(--dur-micro) var(--ease-snap); }
     .report-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
     .report-btn:hover, .report-btn[aria-expanded="true"] { background: color-mix(in oklab, var(--color-accent-3) 18%, var(--color-card)); color: var(--color-ink); }
     .report-btn:active { background: color-mix(in oklab, var(--color-accent-3) 30%, var(--color-card)); }
-    .report-btn.is-done, .report-btn.is-done:hover, .report-btn:disabled { background: none; color: var(--color-muted); cursor: default; }
     .report-form { display: grid; gap: var(--space-sm); margin-top: var(--space-xs); padding: var(--space-md); border-radius: var(--radius-stock); background: color-mix(in oklab, var(--color-accent-3) 10%, var(--color-paper)); }
     .report-form label { display: block; margin-bottom: var(--space-2xs); font-size: var(--text-sm); font-weight: 600; }
     .report-form .hint { font-weight: 500; color: var(--color-muted); }
@@ -491,7 +490,7 @@
       </nav>
     </div>
   </footer>
-  <script>window.SITE_CONFIG = {"lang": "zh-hant", "langPrefix": "/zh-hant", "pageType": "chapter", "chapter": 19, "dojoElement": null, "boss": null, "feedback": {"endpoint": "https://njzrhztlmvhcpjglnuut.supabase.co/functions/v1/critter-feedback", "ratingLabels": ["沒有幫助", "有一點幫助", "有幫助", "很有幫助", "非常有幫助"], "send": "送出回饋", "sending": "傳送中…", "errors": {"empty": "請給個評分或留下訊息。", "invalid_email": "請輸入有效的電子郵件地址。", "invalid_rating": "評分必須介於 1 到 5 顆星。", "message_too_long": "留言不能超過 2,000 個字元。", "rate_limited": "送出次數太多了，請稍等一分鐘再試。", "server": "無法送出回饋，請稍後再試。"}}, "report": {"endpoint": "https://njzrhztlmvhcpjglnuut.supabase.co/functions/v1/critter-feedback", "strings": {"report_button": "打不過這關？", "report_done": "已回報", "report_stage_label": "哪一關？", "report_stage_choose": "不確定", "report_submit": "回報", "report_cancel": "取消", "report_thanks": "謝謝！我會重新檢查這個陣容。"}, "errors": {"rate_limited": "送出次數太多了，請稍等一分鐘再試。", "server": "無法送出回饋，請稍後再試。"}, "optional": "（選填）"}};</script>
+  <script>window.SITE_CONFIG = {"lang": "zh-hant", "langPrefix": "/zh-hant", "pageType": "chapter", "chapter": 19, "dojoElement": null, "boss": null, "feedback": {"endpoint": "https://njzrhztlmvhcpjglnuut.supabase.co/functions/v1/critter-feedback", "ratingLabels": ["沒有幫助", "有一點幫助", "有幫助", "很有幫助", "非常有幫助"], "send": "送出回饋", "sending": "傳送中…", "errors": {"empty": "請給個評分或留下訊息。", "invalid_email": "請輸入有效的電子郵件地址。", "invalid_rating": "評分必須介於 1 到 5 顆星。", "message_too_long": "留言不能超過 2,000 個字元。", "rate_limited": "送出次數太多了，請稍等一分鐘再試。", "server": "無法送出回饋，請稍後再試。"}}, "report": {"endpoint": "https://njzrhztlmvhcpjglnuut.supabase.co/functions/v1/critter-feedback", "strings": {"report_button": "打不過這關？", "report_stage_label": "哪一關？", "report_stage_choose": "不確定", "report_submit": "回報", "report_cancel": "取消", "report_thanks": "謝謝！我會重新檢查這個陣容。"}, "errors": {"rate_limited": "送出次數太多了，請稍等一分鐘再試。", "server": "無法送出回饋，請稍後再試。"}, "optional": "（選填）"}};</script>
   <script>
     (function () {
       var CFG = window.SITE_CONFIG;
@@ -611,22 +610,11 @@
         });
       }
 
-      // "Can't pass this stage?" reports: one per formation per browser, sent to the
-      // critter-feedback Edge Function with kind "stage_report".
+      // "Can't pass this stage?" reports, sent to the critter-feedback Edge Function with
+      // kind "stage_report". The button keeps its label after a report.
       var RP = CFG.report;
       if (RP) {
-        var REPORTED_KEY = 'cf-reported-formations';
         var reportCount = 0;
-        var loadReported = function () {
-          try { return JSON.parse(window.localStorage.getItem(REPORTED_KEY)) || []; } catch (e) { return []; }
-        };
-        var saveReported = function (id) {
-          try {
-            var list = loadReported();
-            if (list.indexOf(id) === -1) list.push(id);
-            window.localStorage.setItem(REPORTED_KEY, JSON.stringify(list.slice(-500)));
-          } catch (e) { /* storage unavailable: the button still resets on reload */ }
-        };
         var el = function (tag, attrs, text) {
           var node = document.createElement(tag);
           Object.keys(attrs || {}).forEach(function (key) { node.setAttribute(key, attrs[key]); });
@@ -638,18 +626,14 @@
           label.appendChild(el('span', { class: 'hint' }, RP.optional));
           return label;
         };
-        var markDone = function (button) {
-          button.disabled = true;
-          button.classList.add('is-done');
-          button.setAttribute('aria-expanded', 'false');
-          button.querySelector('span').textContent = RP.strings.report_done;
-        };
         var closeForm = function (card) {
           var form = card.querySelector('.report-form');
           if (form) form.remove();
           card.querySelector('.report-btn').setAttribute('aria-expanded', 'false');
         };
         var openForm = function (card) {
+          var oldThanks = card.querySelector('.report-thanks');
+          if (oldThanks) oldThanks.remove();
           var S = RP.strings;
           var chapter = card.getAttribute('data-chapter');
           var stages = (card.getAttribute('data-stages') || '').split(',').filter(Boolean);
@@ -706,10 +690,9 @@
               });
             }).then(function () {
               gaEvent('stage_report', { chapter: Number(chapter), stage: stage, language: CFG.lang });
-              saveReported(formationId);
               var thanks = el('p', { class: 'report-thanks', role: 'status' }, S.report_thanks);
               form.replaceWith(thanks);
-              markDone(card.querySelector('.report-btn'));
+              card.querySelector('.report-btn').setAttribute('aria-expanded', 'false');
             }).catch(function (error) {
               showError(RP.errors[error.message] || RP.errors.server);
               submit.disabled = false;
@@ -721,13 +704,10 @@
           (stageSelect || submit).focus();
         };
 
-        var reported = loadReported();
         Array.prototype.forEach.call(document.querySelectorAll('.stage[data-formation-id]'), function (card) {
           var button = card.querySelector('.report-btn');
           if (!button) return;
-          if (reported.indexOf(card.getAttribute('data-formation-id')) !== -1) { markDone(button); return; }
           button.addEventListener('click', function () {
-            if (button.disabled) return;
             if (card.querySelector('.report-form')) { closeForm(card); return; }
             openForm(card);
           });
