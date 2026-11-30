@@ -294,6 +294,7 @@
     .report-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
     .report-btn:hover, .report-btn[aria-expanded="true"] { background: color-mix(in oklab, var(--color-accent-3) 18%, var(--color-card)); color: var(--color-ink); }
     .report-btn:active { background: color-mix(in oklab, var(--color-accent-3) 30%, var(--color-card)); }
+    .report-btn.is-done, .report-btn.is-done:hover, .report-btn:disabled { background: none; color: var(--color-muted); cursor: default; }
     .report-form { display: grid; gap: var(--space-sm); margin-top: var(--space-xs); padding: var(--space-md); border-radius: var(--radius-stock); background: color-mix(in oklab, var(--color-accent-3) 10%, var(--color-paper)); }
     .report-form label { display: block; margin-bottom: var(--space-2xs); font-size: var(--text-sm); font-weight: 600; }
     .report-form .hint { font-weight: 500; color: var(--color-muted); }
@@ -490,7 +491,7 @@
       </nav>
     </div>
   </footer>
-  <script>window.SITE_CONFIG = {"lang": "vi", "langPrefix": "/vi", "pageType": "chapter", "chapter": 43, "dojoElement": null, "boss": null, "feedback": {"endpoint": "https://njzrhztlmvhcpjglnuut.supabase.co/functions/v1/critter-feedback", "ratingLabels": ["Không hữu ích", "Hơi hữu ích", "Hữu ích", "Rất hữu ích", "Cực kỳ hữu ích"], "send": "Gửi góp ý", "sending": "Đang gửi…", "errors": {"empty": "Vui lòng chọn số sao hoặc nhập nội dung.", "invalid_email": "Vui lòng nhập địa chỉ email hợp lệ.", "invalid_rating": "Số sao phải từ 1 đến 5.", "message_too_long": "Nội dung không được vượt quá 2.000 ký tự.", "rate_limited": "Bạn gửi quá nhiều lần. Vui lòng đợi một phút rồi thử lại.", "server": "Không gửi được góp ý. Vui lòng thử lại sau."}}, "report": {"endpoint": "https://njzrhztlmvhcpjglnuut.supabase.co/functions/v1/critter-feedback", "strings": {"report_button": "Không qua được màn này?", "report_stage_label": "Màn nào?", "report_stage_choose": "Không rõ", "report_submit": "Báo cáo", "report_cancel": "Hủy", "report_thanks": "Cảm ơn bạn! Đội hình này sẽ được kiểm tra lại."}, "errors": {"rate_limited": "Bạn gửi quá nhiều lần. Vui lòng đợi một phút rồi thử lại.", "server": "Không gửi được góp ý. Vui lòng thử lại sau."}, "optional": "(không bắt buộc)"}};</script>
+  <script>window.SITE_CONFIG = {"lang": "vi", "langPrefix": "/vi", "pageType": "chapter", "chapter": 43, "dojoElement": null, "boss": null, "feedback": {"endpoint": "https://njzrhztlmvhcpjglnuut.supabase.co/functions/v1/critter-feedback", "ratingLabels": ["Không hữu ích", "Hơi hữu ích", "Hữu ích", "Rất hữu ích", "Cực kỳ hữu ích"], "send": "Gửi góp ý", "sending": "Đang gửi…", "errors": {"empty": "Vui lòng chọn số sao hoặc nhập nội dung.", "invalid_email": "Vui lòng nhập địa chỉ email hợp lệ.", "invalid_rating": "Số sao phải từ 1 đến 5.", "message_too_long": "Nội dung không được vượt quá 2.000 ký tự.", "rate_limited": "Bạn gửi quá nhiều lần. Vui lòng đợi một phút rồi thử lại.", "server": "Không gửi được góp ý. Vui lòng thử lại sau."}}, "report": {"endpoint": "https://njzrhztlmvhcpjglnuut.supabase.co/functions/v1/critter-feedback", "strings": {"report_button": "Không qua được màn này?", "report_done": "Đã báo cáo", "report_stage_label": "Màn nào?", "report_stage_choose": "Không rõ", "report_submit": "Báo cáo", "report_cancel": "Hủy", "report_thanks": "Cảm ơn bạn! Đội hình này sẽ được kiểm tra lại."}, "errors": {"rate_limited": "Bạn gửi quá nhiều lần. Vui lòng đợi một phút rồi thử lại.", "server": "Không gửi được góp ý. Vui lòng thử lại sau."}, "optional": "(không bắt buộc)"}};</script>
   <script>
     (function () {
       var CFG = window.SITE_CONFIG;
@@ -610,11 +611,22 @@
         });
       }
 
-      // "Can't pass this stage?" reports, sent to the critter-feedback Edge Function with
-      // kind "stage_report". The button keeps its label after a report.
+      // "Can't pass this stage?" reports: one per formation per browser, sent to the
+      // critter-feedback Edge Function with kind "stage_report".
       var RP = CFG.report;
       if (RP) {
+        var REPORTED_KEY = 'cf-reported-formations';
         var reportCount = 0;
+        var loadReported = function () {
+          try { return JSON.parse(window.localStorage.getItem(REPORTED_KEY)) || []; } catch (e) { return []; }
+        };
+        var saveReported = function (id) {
+          try {
+            var list = loadReported();
+            if (list.indexOf(id) === -1) list.push(id);
+            window.localStorage.setItem(REPORTED_KEY, JSON.stringify(list.slice(-500)));
+          } catch (e) { /* storage unavailable: the button still resets on reload */ }
+        };
         var el = function (tag, attrs, text) {
           var node = document.createElement(tag);
           Object.keys(attrs || {}).forEach(function (key) { node.setAttribute(key, attrs[key]); });
@@ -626,14 +638,18 @@
           label.appendChild(el('span', { class: 'hint' }, RP.optional));
           return label;
         };
+        var markDone = function (button) {
+          button.disabled = true;
+          button.classList.add('is-done');
+          button.setAttribute('aria-expanded', 'false');
+          button.querySelector('span').textContent = RP.strings.report_done;
+        };
         var closeForm = function (card) {
           var form = card.querySelector('.report-form');
           if (form) form.remove();
           card.querySelector('.report-btn').setAttribute('aria-expanded', 'false');
         };
         var openForm = function (card) {
-          var oldThanks = card.querySelector('.report-thanks');
-          if (oldThanks) oldThanks.remove();
           var S = RP.strings;
           var chapter = card.getAttribute('data-chapter');
           var stages = (card.getAttribute('data-stages') || '').split(',').filter(Boolean);
@@ -690,9 +706,10 @@
               });
             }).then(function () {
               gaEvent('stage_report', { chapter: Number(chapter), stage: stage, language: CFG.lang });
+              saveReported(formationId);
               var thanks = el('p', { class: 'report-thanks', role: 'status' }, S.report_thanks);
               form.replaceWith(thanks);
-              card.querySelector('.report-btn').setAttribute('aria-expanded', 'false');
+              markDone(card.querySelector('.report-btn'));
             }).catch(function (error) {
               showError(RP.errors[error.message] || RP.errors.server);
               submit.disabled = false;
@@ -704,10 +721,13 @@
           (stageSelect || submit).focus();
         };
 
+        var reported = loadReported();
         Array.prototype.forEach.call(document.querySelectorAll('.stage[data-formation-id]'), function (card) {
           var button = card.querySelector('.report-btn');
           if (!button) return;
+          if (reported.indexOf(card.getAttribute('data-formation-id')) !== -1) { markDone(button); return; }
           button.addEventListener('click', function () {
+            if (button.disabled) return;
             if (card.querySelector('.report-form')) { closeForm(card); return; }
             openForm(card);
           });

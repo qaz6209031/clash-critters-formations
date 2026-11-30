@@ -585,6 +585,7 @@ for _lang, _extra in FEEDBACK_STRINGS.items():
 REPORT_STRINGS = {
     "en": {
         "report_button": "Can’t pass this stage?",
+        "report_done": "Reported",
         "report_stage_label": "Which stage?",
         "report_stage_choose": "Not sure",
         "report_submit": "Report",
@@ -593,6 +594,7 @@ REPORT_STRINGS = {
     },
     "zh-hant": {
         "report_button": "打不過這關？",
+        "report_done": "已回報",
         "report_stage_label": "哪一關？",
         "report_stage_choose": "不確定",
         "report_submit": "回報",
@@ -601,6 +603,7 @@ REPORT_STRINGS = {
     },
     "ko": {
         "report_button": "이 스테이지를 못 깨셨나요?",
+        "report_done": "제보 완료",
         "report_stage_label": "어느 스테이지인가요?",
         "report_stage_choose": "잘 모르겠어요",
         "report_submit": "제보하기",
@@ -609,6 +612,7 @@ REPORT_STRINGS = {
     },
     "vi": {
         "report_button": "Không qua được màn này?",
+        "report_done": "Đã báo cáo",
         "report_stage_label": "Màn nào?",
         "report_stage_choose": "Không rõ",
         "report_submit": "Báo cáo",
