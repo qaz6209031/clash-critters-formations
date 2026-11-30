@@ -625,10 +625,10 @@ for _lang, _extra in REPORT_STRINGS.items():
 
 # Switch between a stage's primary lineup and an owner-requested alternative.
 LINEUP_TOGGLE_STRINGS = {
-    "en": {"lineup_toggle_aria": "Choose a lineup", "lineup_main": "Main", "lineup_alternative": "Alternative"},
-    "zh-hant": {"lineup_toggle_aria": "選擇陣容", "lineup_main": "主要陣容", "lineup_alternative": "替代陣容"},
-    "ko": {"lineup_toggle_aria": "편성 선택", "lineup_main": "기본 편성", "lineup_alternative": "대체 편성"},
-    "vi": {"lineup_toggle_aria": "Chọn đội hình", "lineup_main": "Đội hình chính", "lineup_alternative": "Đội hình thay thế"},
+    "en": {"lineup_next_aria": "Show lineup {n} of {total}"},
+    "zh-hant": {"lineup_next_aria": "顯示第 {n} 個陣容（共 {total} 個）"},
+    "ko": {"lineup_next_aria": "{total}개 중 {n}번째 편성 보기"},
+    "vi": {"lineup_next_aria": "Xem đội hình {n}/{total}"},
 }
 for _lang, _extra in LINEUP_TOGGLE_STRINGS.items():
     STRINGS[_lang].update(_extra)
@@ -1130,6 +1130,10 @@ REPORT_FLAG_SVG = ('<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stro
                    'stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>')
 
 
+LINEUP_ARROW_SVG = ('<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3l5 5-5 5" '
+                    'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
 def render_card(group: dict, lang: str, is_first: bool) -> str:
     S = STRINGS[lang]
     chapter = group["chapter"]
@@ -1158,12 +1162,12 @@ def render_card(group: dict, lang: str, is_first: bool) -> str:
     alternative_id, primary_id = group.get("alternative_card_id"), group.get("primary_card_id")
     toggle = ""
     if alternative_id or primary_id:
-        main_id, other_id = (primary_id, card_id) if primary_id else (card_id, alternative_id)
-        toggle = (f'<div class="lineup-toggle" role="group" aria-label="{html.escape(S["lineup_toggle_aria"], quote=True)}">'
-                  f'<button type="button" data-show="{main_id}" aria-pressed="{"false" if primary_id else "true"}">'
-                  f'{html.escape(S["lineup_main"])}</button>'
-                  f'<button type="button" data-show="{other_id}" aria-pressed="{"true" if primary_id else "false"}">'
-                  f'{html.escape(S["lineup_alternative"])}</button></div>')
+        # One arrow button flips between the primary card and its alternative.
+        current, target = (2, 1) if primary_id else (1, 2)
+        aria = S["lineup_next_aria"].format(n=target, total=2)
+        toggle = (f'<button type="button" class="lineup-next" data-show="{primary_id or alternative_id}" '
+                  f'aria-label="{html.escape(aria, quote=True)}" title="{html.escape(aria, quote=True)}">'
+                  f'<span>{current}/2</span>{LINEUP_ARROW_SVG}</button>')
     return (
         f'<article class="stage" id="{card_id}" data-chapter="{chapter}" '
         f'data-formation-id="{group["formation_id"]}" data-source-message-ids="{group["source_ids_attr"]}" '
@@ -1177,9 +1181,9 @@ def render_card(group: dict, lang: str, is_first: bool) -> str:
         f'<time class="posted" datetime="{html.escape(group["posted_at_min"], quote=True)}" title="{html.escape(posted_label, quote=True)}">'
         f'{html.escape(posted_date)}</time></span>'
         f'</h2>'
-        f'<p class="poster">{S["posted_by"]} {group["poster_links"]}</p>'
-        f'{toggle}'
-        f'<div class="board" role="group" aria-label="{board_aria}">{"".join(cells_html)}</div>'
+        + (f'<p class="poster with-toggle"><span>{S["posted_by"]} {group["poster_links"]}</span>{toggle}</p>' if toggle
+           else f'<p class="poster">{S["posted_by"]} {group["poster_links"]}</p>')
+        + f'<div class="board" role="group" aria-label="{board_aria}">{"".join(cells_html)}</div>'
         f'<div class="report"><button type="button" class="report-btn" aria-expanded="false">'
         f'{REPORT_FLAG_SVG}<span>{html.escape(S["report_button"])}</span></button></div></article>')
 

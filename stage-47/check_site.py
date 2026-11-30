@@ -241,7 +241,8 @@ def main() -> None:
             # Alternative lineups are hidden behind a toggle on their primary card.
             alt_ids = [card_id for card_id in ids_only if card_id.endswith("-alt")]
             for alt_id in alt_ids:
-                if f'data-show="{alt_id}"' not in text or f'data-show="{alt_id[:-4]}"' not in text:
+                if (f'class="lineup-next" data-show="{alt_id}"' not in text
+                        or f'class="lineup-next" data-show="{alt_id[:-4]}"' not in text):
                     fail(f"{page.relative_to(SITE)}: {alt_id} needs a lineup toggle")
             total_cards[lang] += len(card_ids) - len(alt_ids)
             if text.count('class="report-btn"') != len(card_ids):
