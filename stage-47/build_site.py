@@ -1724,18 +1724,24 @@ def build() -> None:
         group["posted_at_min"] = min(group["posted_at"],
                                       key=lambda timestamp: datetime.fromisoformat(timestamp.replace("Z", "+00:00")))
 
-    # Pair each alternative with the primary card covering the same stages and place it right after.
+    # Pair each alternative with every primary card that shares its stages: an alternative
+    # can span several primary cards (e.g. 73-1–73-4 over 73-1–73-2 and 73-3–73-4), and
+    # each of those cards gets its own copy behind the arrow toggle, placed right after it.
     alternatives_by_primary = {}
     for group in ordered_groups:
         if not group["alternative"]:
             continue
-        primary = next((g for g in ordered_groups if g["chapter"] == group["chapter"] and not g["alternative"]
-                        and set(group["numbers"]) == set(g["numbers"])), None)
-        assert primary and primary["card_id"] not in alternatives_by_primary, (
-            f'{group["formation_id"]}: an alternative needs exactly one primary card with the same stages')
-        primary["alternative_card_id"] = group["card_id"]
-        group["primary_card_id"] = primary["card_id"]
-        alternatives_by_primary[primary["card_id"]] = group
+        primaries = [g for g in ordered_groups if g["chapter"] == group["chapter"] and not g["alternative"]
+                     and set(group["numbers"]) & set(g["numbers"])]
+        covered = {n for g in primaries for n in g["numbers"]}
+        assert primaries and set(group["numbers"]) <= covered, (
+            f'{group["formation_id"]}: every stage of an alternative needs a primary card')
+        for primary in primaries:
+            assert primary["card_id"] not in alternatives_by_primary, (
+                f'{group["formation_id"]}: {primary["card_id"]} already has an alternative')
+            copy = {**group, "card_id": primary["card_id"] + "-alt", "primary_card_id": primary["card_id"]}
+            primary["alternative_card_id"] = copy["card_id"]
+            alternatives_by_primary[primary["card_id"]] = copy
     ordered_groups = [card for group in ordered_groups if not group["alternative"]
                       for card in (group, *([alternatives_by_primary[group["card_id"]]]
                                             if group["card_id"] in alternatives_by_primary else []))]
