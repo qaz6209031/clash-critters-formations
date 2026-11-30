@@ -4657,5 +4657,141 @@
     "replaces_website_source_message_ids": [
       "1545137120304173076"
     ]
+  },
+  {
+    "source_message_id": "1575524127605784609",
+    "stage_start": 30,
+    "stage_end": 33,
+    "caption_stage_numbers": [
+      30,
+      31,
+      32,
+      33
+    ],
+    "website_stage_numbers": [
+      30,
+      31,
+      32,
+      33
+    ],
+    "screenshot_displayed_stage": null,
+    "screenshot_enemy_level": null,
+    "tatari_level": 1626,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 1626",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "pancake is the posting author.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "blitzmane",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "cheerspring",
+        "orchitoria"
+      ],
+      [
+        null,
+        "umbraveil",
+        "voltazar",
+        "charflutter",
+        "cinderclaw"
+      ],
+      [
+        "donscarab",
+        null,
+        "hyphoria",
+        "rockong",
+        "solaflora"
+      ],
+      [
+        "magnedart",
+        "azurion",
+        "morphanessa",
+        "tideon",
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative from pancake's lineup thread (Chapter 30-36 onwards). Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Orchitoria wears a teal costume and Blitzmane a goggles costume; Magnedart wears a suit costume; catalog standard models are shown.",
+    "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+  },
+  {
+    "source_message_id": "1575864574505394208",
+    "stage_start": 34,
+    "stage_end": 34,
+    "caption_stage_numbers": [
+      34
+    ],
+    "website_stage_numbers": [
+      34
+    ],
+    "screenshot_displayed_stage": null,
+    "screenshot_enemy_level": null,
+    "tatari_level": 1646,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 1646",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "pancake is the posting author.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "blitzmane",
+        null,
+        "voltazar",
+        "orchitoria"
+      ],
+      [
+        "donscarab",
+        "charflutter",
+        "umbraveil",
+        "cheerspring",
+        "cinderclaw"
+      ],
+      [
+        "frostique",
+        null,
+        "hyphoria",
+        "magnedart",
+        "solaflora"
+      ],
+      [
+        null,
+        "azurion",
+        "morphanessa",
+        "tideon",
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative from pancake's lineup thread (Chapter 30-36 onwards). Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Orchitoria wears a teal costume and Blitzmane a goggles costume; Magnedart wears a suit costume; catalog standard models are shown.",
+    "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
   }
 ]

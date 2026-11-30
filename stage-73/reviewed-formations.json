@@ -6771,5 +6771,429 @@
       ]
     ],
     "notes": "Exact forms, evolution tiers and all 25 cells were visually reviewed against the original screenshot and catalog (November 13, 2026). Costumes are shown with the catalog's standard models."
+  },
+  {
+    "source_message_id": "1570115864412426350",
+    "stage_start": 1,
+    "stage_end": 4,
+    "caption_stage_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "website_stage_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "screenshot_displayed_stage": "73-5",
+    "screenshot_enemy_level": 1958,
+    "tatari_level": 1518,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 1518",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "pancake is the posting author.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "orchitoria",
+        "magnedart",
+        "blitzmane",
+        "pandarrior",
+        "rockzilla"
+      ],
+      [
+        "rockong",
+        "cheerspring",
+        "hyphoria",
+        "charflutter",
+        "clangnaga"
+      ],
+      [
+        null,
+        "tideon",
+        "morphanessa",
+        "azurion",
+        "silversear"
+      ],
+      [
+        null,
+        null,
+        null,
+        "solaflora",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative from pancake's lineup thread (Chapter 30-36 onwards). Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Orchitoria wears a teal costume and Blitzmane a goggles costume; catalog standard models are shown.",
+    "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+  },
+  {
+    "source_message_id": "1570117211908218912",
+    "stage_start": 5,
+    "stage_end": 9,
+    "caption_stage_numbers": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "website_stage_numbers": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "screenshot_displayed_stage": null,
+    "screenshot_enemy_level": null,
+    "tatari_level": 1518,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 1518",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "pancake is the posting author.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "orchitoria",
+        "magnedart",
+        "umbraveil",
+        "blitzmane",
+        "pyrodaemon:glitter"
+      ],
+      [
+        null,
+        "charflutter",
+        "hyphoria",
+        "cheerspring",
+        "armorjaw"
+      ],
+      [
+        "clangnaga",
+        "tideon",
+        "morphanessa",
+        "azurion",
+        "silversear"
+      ],
+      [
+        null,
+        null,
+        "solaflora",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative from pancake's lineup thread (Chapter 30-36 onwards). Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Orchitoria wears a teal costume and Blitzmane a goggles costume; catalog standard models are shown. Pyrodaemon's purple flames match the Glitter sprite.",
+    "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+  },
+  {
+    "source_message_id": "1570117985304186984",
+    "stage_start": 10,
+    "stage_end": 10,
+    "caption_stage_numbers": [
+      10
+    ],
+    "website_stage_numbers": [
+      10
+    ],
+    "screenshot_displayed_stage": null,
+    "screenshot_enemy_level": null,
+    "tatari_level": 1518,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 1518",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "pancake is the posting author.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "cribking",
+        "orchitoria",
+        "rockong",
+        null,
+        "blitzmane"
+      ],
+      [
+        null,
+        "cheerspring",
+        null,
+        null,
+        null
+      ],
+      [
+        "magnedart",
+        null,
+        "umbraveil",
+        "hyphoria",
+        null
+      ],
+      [
+        null,
+        "chronerva",
+        "voltmare",
+        null,
+        "silversear"
+      ],
+      [
+        null,
+        "azurion",
+        "morphanessa",
+        "tideon",
+        "solaflora"
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative from pancake's lineup thread (Chapter 30-36 onwards). Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Orchitoria wears a teal costume and Blitzmane a goggles costume; catalog standard models are shown.",
+    "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+  },
+  {
+    "source_message_id": "1570119147709276160",
+    "stage_start": 11,
+    "stage_end": 14,
+    "caption_stage_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "website_stage_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "screenshot_displayed_stage": null,
+    "screenshot_enemy_level": null,
+    "tatari_level": 1518,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 1518",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "pancake is the posting author.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "cribking",
+        "orchitoria",
+        "rockong",
+        null,
+        "blitzmane"
+      ],
+      [
+        null,
+        "cheerspring",
+        null,
+        null,
+        "frostique"
+      ],
+      [
+        "magnedart",
+        null,
+        "umbraveil",
+        "hyphoria",
+        "silversear"
+      ],
+      [
+        null,
+        null,
+        "voltmare",
+        null,
+        "solaflora"
+      ],
+      [
+        null,
+        "azurion",
+        "morphanessa",
+        "tideon",
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative from pancake's lineup thread (Chapter 30-36 onwards). Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Orchitoria wears a teal costume and Blitzmane a goggles costume; catalog standard models are shown.",
+    "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+  },
+  {
+    "source_message_id": "1570120924643196958",
+    "stage_start": 15,
+    "stage_end": 19,
+    "caption_stage_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "website_stage_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "screenshot_displayed_stage": null,
+    "screenshot_enemy_level": null,
+    "tatari_level": 1518,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 1518",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "pancake is the posting author.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "voltverine",
+        "rockong",
+        "pyrodaemon:glitter",
+        "orchitoria",
+        "cribking"
+      ],
+      [
+        "magnedart",
+        "cheerspring",
+        "hyphoria",
+        "silversear",
+        null
+      ],
+      [
+        "solaflora",
+        null,
+        "umbraveil",
+        null,
+        "frostique"
+      ],
+      [
+        null,
+        "azurion",
+        "morphanessa",
+        "tideon",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative from pancake's lineup thread (Chapter 30-36 onwards). Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Orchitoria wears a teal costume and Blitzmane a goggles costume; catalog standard models are shown. Pyrodaemon's purple flames match the Glitter sprite.",
+    "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+  },
+  {
+    "source_message_id": "1570482187294351420",
+    "stage_start": 21,
+    "stage_end": 24,
+    "caption_stage_numbers": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "website_stage_numbers": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "screenshot_displayed_stage": null,
+    "screenshot_enemy_level": null,
+    "tatari_level": 1539,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 1539",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "pancake is the posting author.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "voltverine",
+        "rockong",
+        "orchitoria",
+        "blitzmane",
+        "cribking"
+      ],
+      [
+        "magnedart",
+        "cheerspring",
+        "hyphoria",
+        null,
+        null
+      ],
+      [
+        "solaflora",
+        "clangnaga",
+        "umbraveil",
+        "voltmare",
+        null
+      ],
+      [
+        null,
+        "azurion",
+        "morphanessa",
+        "tideon",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative from pancake's lineup thread (Chapter 30-36 onwards). Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Orchitoria wears a teal costume and Blitzmane a goggles costume; catalog standard models are shown.",
+    "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
   }
 ]

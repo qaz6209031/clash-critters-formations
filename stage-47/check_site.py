@@ -249,7 +249,8 @@ def main() -> None:
                 fail(f"{page.relative_to(SITE)}: every card needs one \"can't pass\" report button")
             for card_id, card_chapter, first_stage, stages_attr in re.findall(
                     r'<article class="stage" id="(stage-(\d+)-(\d+)(?:-alt)?)"[^>]*?data-stages="([\d,]+)"', text):
-                if stages_attr.split(",")[0] != first_stage:
+                # An alternative may span several primary cards, so it starts at its own first stage.
+                if not card_id.endswith("-alt") and stages_attr.split(",")[0] != first_stage:
                     fail(f"{page.relative_to(SITE)}: {card_id} data-stages should start at its first stage")
 
     dojo_cards = {lang: 0 for lang in LANGS}
