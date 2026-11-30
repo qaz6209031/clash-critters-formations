@@ -1570,5 +1570,206 @@
     "replaces_website_source_message_ids": [
       "1544819062838661131"
     ]
+  },
+  {
+    "source_message_id": "1568888515629023322",
+    "stage_start": 30,
+    "stage_end": 32,
+    "caption_stage_numbers": [
+      30,
+      31,
+      32
+    ],
+    "website_stage_numbers": [
+      30
+    ],
+    "screenshot_displayed_stage": "32-33",
+    "screenshot_enemy_level": null,
+    "tatari_level": 633,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 633",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from link stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "voltverine",
+        "sonarbat",
+        "voltazar",
+        "blitzmane",
+        "serrabloom"
+      ],
+      [
+        "clangnaga",
+        "charflutter",
+        "trippet",
+        "cheerspring",
+        "silversear"
+      ],
+      [
+        "frostique",
+        "azurion",
+        "waveflutter",
+        "tideon",
+        "solaflora"
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage. Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. The lion uses base Zappur artwork with a goggles costume; the caption says Lion is T3, so it is recorded as Blitzmane. Charflutter wears a flower costume.",
+    "stage_assignment_basis": "Author's caption; only the frequently reported stage is shown as an alternative.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newest lower-level clear found that differs from the current lineup."
+  },
+  {
+    "source_message_id": "1570330521500778556",
+    "stage_start": 60,
+    "stage_end": 62,
+    "caption_stage_numbers": [
+      60,
+      61,
+      62
+    ],
+    "website_stage_numbers": [
+      60
+    ],
+    "screenshot_displayed_stage": null,
+    "screenshot_enemy_level": null,
+    "tatari_level": 658,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 658",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from link stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        "blitzmane",
+        null,
+        null,
+        null
+      ],
+      [
+        "serrabloom",
+        "cheerspring",
+        "sonarbat",
+        null,
+        null
+      ],
+      [
+        "silversear",
+        "rockwu",
+        "zapantler",
+        "clangnaga",
+        null
+      ],
+      [
+        null,
+        "trippet",
+        "boltskipper",
+        "charflutter",
+        "solaflora"
+      ],
+      [
+        null,
+        null,
+        "tideon",
+        "waveflutter",
+        "azurion"
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage. Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. The lion (Zappur artwork, goggles costume) and the monkey (Rockfu artwork, costume with a sword) are recorded as Blitzmane and Rockwu because the caption says Monkey and Lion are T3.",
+    "stage_assignment_basis": "Author's caption; only the frequently reported stage is shown as an alternative.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newest lower-level clear found that differs from the current lineup."
+  },
+  {
+    "source_message_id": "1570672942717739041",
+    "stage_start": 70,
+    "stage_end": 72,
+    "caption_stage_numbers": [
+      70,
+      71,
+      72
+    ],
+    "website_stage_numbers": [
+      70
+    ],
+    "screenshot_displayed_stage": null,
+    "screenshot_enemy_level": null,
+    "tatari_level": 663,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 663",
+    "tatari_level_basis": "Level explicitly stated in this source message; enemy level is recorded separately.",
+    "level_from_original_post_clear_screenshot": false,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from link stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        "blitzmane",
+        "serrabloom",
+        "armorjaw"
+      ],
+      [
+        null,
+        "pearpair",
+        "zapup",
+        "charflutter",
+        "voltazar"
+      ],
+      [
+        "solaflora",
+        "cheerspring",
+        "sonarbat",
+        "trippet",
+        "silversear"
+      ],
+      [
+        "azurion",
+        "waveflutter",
+        "tideon",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage. Occupied cells and forms were matched to the planner catalog from the post-clear screenshot. The lion uses base Zappur artwork with a goggles costume; the caption says Lion is T3, so it is recorded as Blitzmane.",
+    "stage_assignment_basis": "Author's caption; only the frequently reported stage is shown as an alternative.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newest lower-level clear found that differs from the current lineup."
   }
 ]

@@ -6841,7 +6841,13 @@
     "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
     "selected_for_website": true,
     "alternative": true,
-    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added.",
+    "extraction_corrections": [
+      {
+        "reviewed_at": "2026-11-30",
+        "basis": "Original screenshot rechecked against the catalog sprites: the blue bat with orange flame wings is Sonarbat (T3), not Umbraveil."
+      }
+    ]
   },
   {
     "source_message_id": "1570117211908218912",
@@ -6875,7 +6881,7 @@
       [
         "orchitoria",
         "magnedart",
-        "umbraveil",
+        "sonarbat",
         "blitzmane",
         "pyrodaemon:glitter"
       ],
@@ -6914,7 +6920,13 @@
     "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
     "selected_for_website": true,
     "alternative": true,
-    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added.",
+    "extraction_corrections": [
+      {
+        "reviewed_at": "2026-11-30",
+        "basis": "Original screenshot rechecked against the catalog sprites: the blue bat with orange flame wings is Sonarbat (T3), not Umbraveil."
+      }
+    ]
   },
   {
     "source_message_id": "1570117985304186984",
@@ -6954,7 +6966,7 @@
       [
         "magnedart",
         null,
-        "umbraveil",
+        "sonarbat",
         "hyphoria",
         null
       ],
@@ -6979,7 +6991,13 @@
     "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
     "selected_for_website": true,
     "alternative": true,
-    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added.",
+    "extraction_corrections": [
+      {
+        "reviewed_at": "2026-11-30",
+        "basis": "Original screenshot rechecked against the catalog sprites: the blue bat with orange flame wings is Sonarbat (T3), not Umbraveil."
+      }
+    ]
   },
   {
     "source_message_id": "1570119147709276160",
@@ -7025,7 +7043,7 @@
       [
         "magnedart",
         null,
-        "umbraveil",
+        "sonarbat",
         "hyphoria",
         "silversear"
       ],
@@ -7050,7 +7068,13 @@
     "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
     "selected_for_website": true,
     "alternative": true,
-    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added.",
+    "extraction_corrections": [
+      {
+        "reviewed_at": "2026-11-30",
+        "basis": "Original screenshot rechecked against the catalog sprites: the blue bat with orange flame wings is Sonarbat (T3), not Umbraveil."
+      }
+    ]
   },
   {
     "source_message_id": "1570120924643196958",
@@ -7098,7 +7122,7 @@
       [
         "solaflora",
         null,
-        "umbraveil",
+        "sonarbat",
         null,
         "frostique"
       ],
@@ -7123,7 +7147,13 @@
     "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
     "selected_for_website": true,
     "alternative": true,
-    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added.",
+    "extraction_corrections": [
+      {
+        "reviewed_at": "2026-11-30",
+        "basis": "Original screenshot rechecked against the catalog sprites: the blue bat with orange flame wings is Sonarbat (T3), not Umbraveil."
+      }
+    ]
   },
   {
     "source_message_id": "1570482187294351420",
@@ -7169,7 +7199,7 @@
       [
         "solaflora",
         "clangnaga",
-        "umbraveil",
+        "sonarbat",
         "voltmare",
         null
       ],
@@ -7194,6 +7224,12 @@
     "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
     "selected_for_website": true,
     "alternative": true,
-    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added.",
+    "extraction_corrections": [
+      {
+        "reviewed_at": "2026-11-30",
+        "basis": "Original screenshot rechecked against the catalog sprites: the blue bat with orange flame wings is Sonarbat (T3), not Umbraveil."
+      }
+    ]
   }
 ]

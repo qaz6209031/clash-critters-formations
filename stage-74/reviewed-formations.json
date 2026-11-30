@@ -4701,7 +4701,7 @@
       ],
       [
         null,
-        "umbraveil",
+        "sonarbat",
         "voltazar",
         "charflutter",
         "cinderclaw"
@@ -4727,7 +4727,13 @@
     "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
     "selected_for_website": true,
     "alternative": true,
-    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added.",
+    "extraction_corrections": [
+      {
+        "reviewed_at": "2026-11-30",
+        "basis": "Original screenshot rechecked against the catalog sprites: the blue bat with orange flame wings is Sonarbat (T3), not Umbraveil."
+      }
+    ]
   },
   {
     "source_message_id": "1575864574505394208",
@@ -4767,7 +4773,7 @@
       [
         "donscarab",
         "charflutter",
-        "umbraveil",
+        "sonarbat",
         "cheerspring",
         "cinderclaw"
       ],
@@ -4792,6 +4798,12 @@
     "stage_assignment_basis": "Author's inclusive caption; no extra stage is inferred.",
     "selected_for_website": true,
     "alternative": true,
-    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added."
+    "selection_reason": "November 30, 2026: owner asked to add pancake's lineups as alternatives where they differ from Casey's; posts the author labels as Casey's lineup (73-20, 73-25–73-29, 73-30, 73-31–73-34) are not added.",
+    "extraction_corrections": [
+      {
+        "reviewed_at": "2026-11-30",
+        "basis": "Original screenshot rechecked against the catalog sprites: the blue bat with orange flame wings is Sonarbat (T3), not Umbraveil."
+      }
+    ]
   }
 ]
