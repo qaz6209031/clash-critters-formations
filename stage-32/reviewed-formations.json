@@ -1771,5 +1771,76 @@
     "selected_for_website": true,
     "alternative": true,
     "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newest lower-level clear found that differs from the current lineup."
+  },
+  {
+    "source_message_id": "1568851007981625455",
+    "stage_start": 1,
+    "stage_end": 4,
+    "caption_stage_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "website_stage_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "screenshot_displayed_stage": "32-5",
+    "screenshot_enemy_level": 837,
+    "tatari_level": 631,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 631",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "armorjaw",
+        "hellhound",
+        "lickflicker",
+        "cheerspring",
+        "zapooch"
+      ],
+      [
+        "shellshy",
+        "charflutter",
+        "pyroprawn",
+        "sonarbat",
+        null
+      ],
+      [
+        null,
+        "solaflora",
+        "trippet",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "tideon",
+        "waveflutter",
+        "azurion"
+      ],
+      [
+        null,
+        null,
+        "silversear",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; lower level than Harsh's Lv.637 lineup. The caption also names 31-80, which is outside this chapter file. All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.631). Zapooch wears goggles; the catalog standard model is shown.",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 1, 2026: owner asked for alternatives on the next most-reported stages; clear found that differs from the current lineup."
   }
 ]

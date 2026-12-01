@@ -5567,5 +5567,70 @@
     "replaces_website_source_message_ids": [
       "1563244604495630507"
     ]
+  },
+  {
+    "source_message_id": "1576852026015617026",
+    "stage_start": 70,
+    "stage_end": 70,
+    "caption_stage_numbers": [
+      70
+    ],
+    "website_stage_numbers": [
+      70
+    ],
+    "screenshot_displayed_stage": "24-71",
+    "screenshot_enemy_level": 646,
+    "tatari_level": 447,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "Lvl 447",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        "lickflicker",
+        null
+      ],
+      [
+        "serrabloom",
+        null,
+        "rockshell",
+        "pyroprawn",
+        "blitzmane"
+      ],
+      [
+        null,
+        null,
+        "rockwu",
+        "cheerspring",
+        "zapantler"
+      ],
+      [
+        "frugagon",
+        "azurion",
+        "waveflutter",
+        "tideon",
+        null
+      ],
+      [
+        "solaflora",
+        "aquariel",
+        "humbleetle",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; lower level than the current Lv.482 lineup and posted after the October 21 update. All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.447 cards).",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 1, 2026: owner asked for alternatives on the next most-reported stages; clear found that differs from the current lineup."
   }
 ]

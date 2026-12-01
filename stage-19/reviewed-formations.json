@@ -2769,5 +2769,70 @@
     "selected_for_website": true,
     "alternative": true,
     "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newer lower-level clear found that differs from the current lineup."
+  },
+  {
+    "source_message_id": "1573502029249388624",
+    "stage_start": 64,
+    "stage_end": 64,
+    "caption_stage_numbers": [
+      64
+    ],
+    "website_stage_numbers": [
+      64
+    ],
+    "screenshot_displayed_stage": "19-65",
+    "screenshot_enemy_level": null,
+    "tatari_level": 346,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "Lvl 346",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        "blitzmane",
+        null,
+        null
+      ],
+      [
+        "rockwu",
+        "ospisces",
+        "rizzler",
+        "rockshell",
+        null
+      ],
+      [
+        "stalkerix",
+        "cheerspring",
+        "synthhog",
+        null,
+        null
+      ],
+      [
+        "solaflora",
+        null,
+        "bubbit",
+        "waveflutter",
+        "azurion"
+      ],
+      [
+        null,
+        null,
+        "sparkdoe",
+        "humbleetle",
+        "frostique"
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; same level as chiaki's Lv.346 lineup but a different team. All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.346 cards).",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 1, 2026: owner asked for alternatives on the next most-reported stages; clear found that differs from the current lineup."
   }
 ]
