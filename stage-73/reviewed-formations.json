@@ -7231,5 +7231,77 @@
         "basis": "Original screenshot rechecked against the catalog sprites: the blue bat with orange flame wings is Sonarbat (T3), not Umbraveil."
       }
     ]
+  },
+  {
+    "source_message_id": "1574924020682334224",
+    "stage_start": 70,
+    "stage_end": 74,
+    "caption_stage_numbers": [
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "website_stage_numbers": [
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "screenshot_displayed_stage": "73-75",
+    "screenshot_enemy_level": 1993,
+    "tatari_level": 1655,
+    "tatari_level_source": "image",
+    "tatari_level_basis": "Player level 1655 is readable on the unit cards in this source's own post-clear screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "ignitoad",
+        "cribking",
+        "orchitoria",
+        "blitzmane",
+        "armorjaw"
+      ],
+      [
+        null,
+        "charflutter",
+        "hyphoria",
+        "cheerspring",
+        null
+      ],
+      [
+        "silversear",
+        null,
+        "sonarbat",
+        "rockong",
+        null
+      ],
+      [
+        "azurion",
+        "morphanessa",
+        "tideon",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "solaflora",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for 73-70; differs from Casey's 73-70 – 73-74 lineups (Ignitoad, Cribking, Charflutter, Silversear and Sonarbat in place of Casey's Pyrodaemon, Taiglow, Cinderclaw, Umbraveil and Frostique). All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.1655 cards, Italian UI). Ignitoad shows blue flame swirls (likely its Glitter look) and Blitzmane wears goggles; catalog standard models are shown.",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked for an alternative on 73-70; newer clear (Nov 24) that differs from Casey's lineup."
   }
 ]
