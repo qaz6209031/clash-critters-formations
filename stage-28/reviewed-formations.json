@@ -5621,5 +5621,70 @@
       ]
     ],
     "notes": "Exact forms, evolution tiers and all 25 cells were visually reviewed against the original screenshot and catalog (November 20, 2026). Rows calibrated against the same player's 28-50 screenshot from the same device. Costumes are shown with the catalog's standard models."
+  },
+  {
+    "source_message_id": "1575409529456435262",
+    "stage_start": 80,
+    "stage_end": 80,
+    "caption_stage_numbers": [
+      80
+    ],
+    "website_stage_numbers": [
+      80
+    ],
+    "screenshot_displayed_stage": "29-1",
+    "screenshot_enemy_level": null,
+    "tatari_level": 542,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 542",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "hellhound",
+        "zapooch",
+        "ospisces",
+        "serrabloom",
+        "rockshell"
+      ],
+      [
+        null,
+        "cheerspring",
+        "trippet",
+        "charflutter",
+        "rockwu"
+      ],
+      [
+        "azurion",
+        "waveflutter",
+        "tideon:glitter",
+        null,
+        "zenscarab"
+      ],
+      [
+        null,
+        "solaflora",
+        "frostpaw",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage. Occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.542 cards). Azurion wears a top hat and Zapooch aviator goggles; catalog standard models are shown. Tideon is the Glitter variant.",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newer lower-level clear found that differs from the current lineup."
   }
 ]

@@ -2700,5 +2700,74 @@
     "website_stage_numbers": [
       80
     ]
+  },
+  {
+    "source_message_id": "1571805471160008715",
+    "stage_start": 53,
+    "stage_end": 55,
+    "caption_stage_numbers": [
+      53,
+      54,
+      55
+    ],
+    "website_stage_numbers": [
+      53,
+      54,
+      55
+    ],
+    "screenshot_displayed_stage": "19-56",
+    "screenshot_enemy_level": null,
+    "tatari_level": 324,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "Lvl 324",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "firecoil",
+        "rizzler",
+        "blitzmane",
+        "ospisces"
+      ],
+      [
+        null,
+        "kitjitsu",
+        "stalkerix",
+        "cheerlet:glitter",
+        "blubbles"
+      ],
+      [
+        "azurion",
+        "waveflutter",
+        "rockwu",
+        "rockshell",
+        null
+      ],
+      [
+        null,
+        "frostique",
+        "solaflora",
+        "sparkdoe",
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage. Occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.324 cards). Cheerlet is the Glitter variant.",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newer lower-level clear found that differs from the current lineup."
   }
 ]
