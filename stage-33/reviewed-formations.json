@@ -1200,5 +1200,74 @@
     "notes": "",
     "selection_reason": "Author-reported clear covering the stage block; exhaustive lowest-level comparison waived by user.",
     "level_from_original_post_clear_screenshot": false
+  },
+  {
+    "source_message_id": "1572292495184765010",
+    "stage_start": 10,
+    "stage_end": 12,
+    "caption_stage_numbers": [
+      10,
+      11,
+      12
+    ],
+    "website_stage_numbers": [
+      10,
+      11,
+      12
+    ],
+    "screenshot_displayed_stage": "33-13",
+    "screenshot_enemy_level": 867,
+    "tatari_level": 684,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 684",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "zapooch",
+        "lickflicker",
+        "serrabloom",
+        "kitjitsu"
+      ],
+      [
+        "tideon",
+        "cheerspring",
+        "charflutter",
+        "trippet",
+        "silversear"
+      ],
+      [
+        "zapantler",
+        "clangnaga",
+        "flarevix",
+        "waveflutter",
+        "azurion"
+      ],
+      [
+        null,
+        null,
+        null,
+        "solaflora",
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; lower level than Antzer's Lv.703 lineup and a different team. All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot. The author says it is very level-dependent and would be easier with Fire dojo 5. Zapooch wears goggles; the catalog standard model is shown.",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 1, 2026: owner asked for alternatives on the next most-reported stages; clear found that differs from the current lineup."
   }
 ]

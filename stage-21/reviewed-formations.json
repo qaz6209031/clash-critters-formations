@@ -4211,5 +4211,70 @@
     "replaces_website_source_message_ids": [
       "1544109171153051738"
     ]
+  },
+  {
+    "source_message_id": "1574367479721885798",
+    "stage_start": 80,
+    "stage_end": 80,
+    "caption_stage_numbers": [
+      80
+    ],
+    "website_stage_numbers": [
+      80
+    ],
+    "screenshot_displayed_stage": "22-1",
+    "screenshot_enemy_level": 569,
+    "tatari_level": 376,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "Lvl 376",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        "serrabloom",
+        "blitzmane",
+        "ospisces"
+      ],
+      [
+        "kitjitsu",
+        null,
+        "solaflora",
+        "cheerspring",
+        null
+      ],
+      [
+        null,
+        "azurion",
+        "waveflutter",
+        "rockwu",
+        "blubbles"
+      ],
+      [
+        null,
+        null,
+        "synthhog",
+        "rockshell",
+        null
+      ],
+      [
+        "firefox",
+        "frostique",
+        "capobeetle",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; newer clear that differs from Vrondius's Lv.364 lineup (no lower-level clear was found). All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.376 cards). Firefox wears a flower crown; the catalog standard model is shown.",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 1, 2026: owner asked for alternatives on the next most-reported stages; clear found that differs from the current lineup."
   }
 ]

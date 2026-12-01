@@ -5282,5 +5282,70 @@
     "selected_for_website": true,
     "alternative": true,
     "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newest lower-level clear found that differs from the current lineup."
+  },
+  {
+    "source_message_id": "1564881458915450980",
+    "stage_start": 80,
+    "stage_end": 80,
+    "caption_stage_numbers": [
+      80
+    ],
+    "website_stage_numbers": [
+      80
+    ],
+    "screenshot_displayed_stage": "26-1",
+    "screenshot_enemy_level": 676,
+    "tatari_level": 478,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lv478",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "manteeny",
+        null,
+        "rubblet",
+        "rockfu",
+        "zappur"
+      ],
+      [
+        "trippet",
+        "frugling",
+        "gibber",
+        "cheerspring",
+        "voltfawn"
+      ],
+      [
+        "frostnip",
+        "blueflick",
+        "ripplewing",
+        "tideon",
+        "solaflora"
+      ],
+      [
+        null,
+        null,
+        "humbleetle",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; lower level than the current Lv.509 lineup and posted after the October 21 update. Uses many T1/T2 forms (the author lists Blueflick, Frugling and Gibber as deliberately low tier). All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.478 cards). Rubblet wears a scarf and Blueflick a hat; catalog standard models are shown. The author cleared with 0 seconds left and recommends a higher level.",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 1, 2026: owner asked for alternatives on the next most-reported stages; clear found that differs from the current lineup."
   }
 ]

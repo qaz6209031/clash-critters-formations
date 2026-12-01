@@ -1940,5 +1940,73 @@
     ],
     "needs_review": false,
     "notes": "Caption reports 31-80 at level 604 with badges 44444; screenshot shows 32-1, the next chapter after this clear. No enemy-level text is shown. Exact forms, tiers and occupied cells visually matched to the planner catalog; inventory cards show level 604."
+  },
+  {
+    "source_message_id": "1550277954737541181",
+    "stage_start": 47,
+    "stage_end": 49,
+    "caption_stage_numbers": [
+      47,
+      48,
+      49
+    ],
+    "website_stage_numbers": [
+      47,
+      48,
+      49
+    ],
+    "screenshot_displayed_stage": "31-50",
+    "screenshot_enemy_level": 826,
+    "tatari_level": 628,
+    "tatari_level_source": "image",
+    "tatari_level_basis": "Player level 628 is readable on the unit cards in this source's own post-clear screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "rockshell",
+        "kitjitsu",
+        "hellhound",
+        "blitzmane",
+        null
+      ],
+      [
+        "rockwu",
+        "cheerspring",
+        "hyphoria",
+        "charflutter",
+        "snoozebo"
+      ],
+      [
+        null,
+        "tideon",
+        "waveflutter",
+        "azurion",
+        "clangnaga"
+      ],
+      [
+        null,
+        "firefox",
+        "solaflora",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; differs from Casey's Lv.604 lineup (Kitjitsu, Snoozebo, Firefox and a different arrangement). No lower-level clear was found; this one is Lv.628. All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.628 cards).",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 1, 2026: owner asked for alternatives on the next most-reported stages; clear found that differs from the current lineup."
   }
 ]
