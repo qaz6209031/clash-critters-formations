@@ -35381,5 +35381,64 @@
     "channel_id": "1564312728666112070",
     "attachments": [],
     "local_image_path": null
+  },
+  {
+    "id": "1575409529456435262",
+    "text": "28-80\nlvl 542",
+    "display_name": "qqDuong - 40163117",
+    "posted_at": "2026-11-26T07:15:01.516Z",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1573359451304362096/1575409529456435262",
+    "permalink_method": "Original message ID and thread read from the authenticated Discord website DOM; posted_at derived from the message snowflake.",
+    "channel_id": "1573359451304362096",
+    "attachments": [],
+    "local_image_path": null,
+    "source_thread": "qqDuong's adventure - hit or miss idk"
+  },
+  {
+    "id": "1571805471160008715",
+    "text": "Lvl 324 19-53 > 19-55",
+    "display_name": "yangHGI",
+    "posted_at": "2026-11-16T08:33:47.058Z",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1561259388663107604/1571805471160008715",
+    "permalink_method": "Original message ID and thread read from the authenticated Discord website DOM; posted_at derived from the message snowflake.",
+    "channel_id": "1561259388663107604",
+    "attachments": [],
+    "local_image_path": null,
+    "source_thread": "Story line up"
+  },
+  {
+    "id": "1573571123239452712",
+    "text": "Lvl 346 20-10 0 sec win",
+    "display_name": "yangHGI",
+    "posted_at": "2026-11-21T05:29:51.318Z",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1561259388663107604/1573571123239452712",
+    "permalink_method": "Original message ID and thread read from the authenticated Discord website DOM; posted_at derived from the message snowflake.",
+    "channel_id": "1561259388663107604",
+    "attachments": [],
+    "local_image_path": null,
+    "source_thread": "Story line up"
+  },
+  {
+    "id": "1576186741130535004",
+    "text": "30-10\nlvl 575, referenced from <@702373529483608075> , use <:Flameow_Derp:1501749342501998602> to get the atk buff",
+    "display_name": "qqDuong - 40163117",
+    "posted_at": "2026-11-28T10:43:23.219Z",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1573359451304362096/1576186741130535004",
+    "permalink_method": "Original message ID and thread read from the authenticated Discord website DOM; posted_at derived from the message snowflake.",
+    "channel_id": "1573359451304362096",
+    "attachments": [],
+    "local_image_path": null,
+    "source_thread": "qqDuong's adventure - hit or miss idk"
+  },
+  {
+    "id": "1570477303702495262",
+    "text": "51-10 to 51-14, lvl 1037, 55566\n\nbig level jump! needed 10+ retries and only goonbug should die\n\ni found second pic to also work but lacked a bit of damage on the boss, unsure if it actually would since i was too lazy to keep on resetting but it might work for some people! <:FrugHeHe:1560286550116532375>",
+    "display_name": "jacobdumbnut",
+    "posted_at": "2026-11-12T16:36:07.260Z",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1538058267190632448/1570477303702495262",
+    "permalink_method": "Original message ID and thread read from the authenticated Discord website DOM; posted_at derived from the message snowflake.",
+    "channel_id": "1538058267190632448",
+    "attachments": [],
+    "local_image_path": null
   }
 ]

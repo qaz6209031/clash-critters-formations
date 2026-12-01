@@ -2856,5 +2856,78 @@
     "replaces_website_source_message_ids": [
       "1544017142817624236"
     ]
+  },
+  {
+    "source_message_id": "1570477303702495262",
+    "stage_start": 10,
+    "stage_end": 14,
+    "caption_stage_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "website_stage_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "screenshot_displayed_stage": "51-15",
+    "screenshot_enemy_level": null,
+    "tatari_level": 1037,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 1037",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "The visible posting author is preserved; any adapted-from mention stays in the original caption.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        "capobeetle",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "rockong",
+        "flarevix",
+        "serrabloom",
+        null
+      ],
+      [
+        null,
+        "charflutter",
+        "cheerspring",
+        "stormlion",
+        null
+      ],
+      [
+        "azurion",
+        "waveflutter",
+        "tideon:glitter",
+        "hyphoria",
+        "voltverine"
+      ],
+      [
+        "solaflora",
+        "lickflicker",
+        "silversear",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; differs from Casey's 51-11–51-14 lineup. Board from the author's first (cleared) picture; the second picture is an untested variant and is not used. Occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.1037 cards). Stormlion wears goggles and Lickflicker a jester hat; catalog standard models are shown. Tideon is the Glitter variant. The author needed 10+ retries; only the beetle (Capobeetle) should die.",
+    "stage_assignment_basis": "Only the stages explicitly named in the author's caption; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "November 30, 2026: owner asked for alternatives on the most-reported stages; newer lower-level clear found that differs from the current lineup."
   }
 ]
