@@ -5675,13 +5675,13 @@
     },
     "board": [
       [
+        null,
         "meteorax",
-        "rockong",
-        null
+        "rockong"
       ],
       [
+        null,
         "rockshell",
-        null,
         null
       ],
       [
@@ -5690,12 +5690,12 @@
         null
       ],
       [
+        null,
         "dharmadder",
-        "zenscarab",
-        null
+        "zenscarab"
       ]
     ],
-    "notes": "Tiers read from the dojo roman numerals: Rockong IV, Meteorax IV, Dharmadder IV, Rockshell III, Zenscarab III. Image supplied by the owner (downloaded from this post); the in-app preview did not load.",
+    "notes": "Tiers read from the dojo roman numerals: Rockong IV, Meteorax IV, Dharmadder IV, Rockshell III, Zenscarab III. Image supplied by the owner (downloaded from this post); the in-app preview did not load. December 1, 2026: every unit moved one column right at the owner's request.",
     "selected_for_website": true
   },
   {
@@ -5857,27 +5857,27 @@
     },
     "board": [
       [
-        null,
         "meteorax",
+        null,
         "rockong"
       ],
       [
-        null,
         "rockshell",
-        null
-      ],
-      [
-        null,
         null,
         null
       ],
       [
         null,
+        null,
+        null
+      ],
+      [
         "zenscarab",
+        null,
         "dharmadder"
       ]
     ],
-    "notes": "Tiers read from the dojo roman numerals: Rockong IV, Meteorax IV, Dharmadder IV, Rockshell III, Zenscarab III. Taken on the regular battle screen (player Lvl 1706); stage 7-10 per the caption.",
+    "notes": "Tiers read from the dojo roman numerals: Rockong IV, Meteorax IV, Dharmadder IV, Rockshell III, Zenscarab III. Taken on the regular battle screen (player Lvl 1706); stage 7-10 per the caption. December 1, 2026: the middle column moved to the left column at the owner's request.",
     "selected_for_website": true
   }
 ]
