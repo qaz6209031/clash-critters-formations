@@ -169,6 +169,7 @@ STRINGS = {
         "chapter_description_empty": "No verified formations are available yet for Chapter {n} (stages {n}-1–{n}-80).",
         "chapter_h1": "Chapter {n} Formations",
         "empty_chapter_message": "No verified formations available for this chapter yet.",
+        "missing_stages_message": "No verified lineup yet for {stages}.",
         "next_stage_button": "Next: Stage {n}-1",
         "next_stage_aria": "Go to Chapter {n}, starting at stage {n}-1",
         "donation_label": "Finding these formations helpful?",
@@ -247,6 +248,7 @@ STRINGS = {
         "chapter_description_empty": "第 {n} 章（關卡 {n}-1–{n}-80）目前尚無已驗證的陣容。",
         "chapter_h1": "第 {n} 章陣容",
         "empty_chapter_message": "這個章節目前尚無已驗證的陣容。",
+        "missing_stages_message": "以下關卡目前尚無已驗證的陣容：{stages}。",
         "next_stage_button": "下一關：{n}-1",
         "next_stage_aria": "前往第 {n} 章，從關卡 {n}-1 開始",
         "donation_label": "覺得這些陣容有幫助嗎？",
@@ -321,6 +323,7 @@ STRINGS = {
         "chapter_description_empty": "챕터 {n}(스테이지 {n}-1–{n}-80)에는 아직 검증된 진형이 없습니다.",
         "chapter_h1": "챕터 {n} 진형",
         "empty_chapter_message": "이 챕터에는 아직 검증된 진형이 없습니다.",
+        "missing_stages_message": "아직 검증된 진형이 없는 스테이지: {stages}",
         "next_stage_button": "다음: 스테이지 {n}-1",
         "next_stage_aria": "챕터 {n}의 스테이지 {n}-1로 이동",
         "donation_label": "진형 정보가 도움이 되셨나요?",
@@ -399,6 +402,7 @@ STRINGS = {
         "chapter_description_empty": "Chưa có đội hình nào được xác minh cho Chương {n} (màn {n}-1–{n}-80).",
         "chapter_h1": "Đội hình Chương {n}",
         "empty_chapter_message": "Chưa có đội hình nào được xác minh cho chương này.",
+        "missing_stages_message": "Chưa có đội hình được xác minh cho màn {stages}.",
         "next_stage_button": "Tiếp theo: Màn {n}-1",
         "next_stage_aria": "Đi đến Chương {n}, bắt đầu từ màn {n}-1",
         "donation_label": "Thấy các đội hình này hữu ích?",
@@ -1249,10 +1253,16 @@ def render_updates_main(lang: str) -> str:
     return f'<div class="updates-content">{intro}{"".join(entries)}</div>'
 
 
-def render_chapter_main(lang: str, chapter_number: int, cards_html: list[str]) -> str:
+def render_chapter_main(lang: str, chapter_number: int, cards_html: list[str],
+                        missing_numbers: list[int] | None = None) -> str:
     S = STRINGS[lang]
     if cards_html:
         body = f'<div class="cards-grid" id="chapter-cards">{"".join(cards_html)}</div>'
+        if missing_numbers:
+            # Partially covered chapter: say which stages have no lineup, so viewers
+            # don't have to ask for them through the feedback form.
+            missing = S["missing_stages_message"].format(stages=stage_label(missing_numbers, chapter_number))
+            body = f'<p class="missing-stages">{html.escape(missing)}</p>' + body
     else:
         body = f'<p class="empty-chapter">{html.escape(S["empty_chapter_message"])}</p>'
     numbers = [c["chapter"] for c in CHAPTERS]
@@ -1996,7 +2006,9 @@ def build() -> None:
         for lang in LANGS:
             strings = STRINGS[lang]
             cards_html = [render_card(group, lang, index == 0) for index, group in enumerate(group_list)]
-            main_content = render_chapter_main(lang, number, cards_html)
+            covered = {n for group in group_list for n in group["numbers"]}
+            missing_numbers = [n for n in range(chapter["first"], chapter["last"] + 1) if n not in covered]
+            main_content = render_chapter_main(lang, number, cards_html, missing_numbers)
             title = strings["chapter_title"].format(n=number)
             if stats["cards"]:
                 level_clause = (strings["chapter_level_clause"].format(lo=stats["level_min"], hi=stats["level_max"])
