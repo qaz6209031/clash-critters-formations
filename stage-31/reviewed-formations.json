@@ -2008,5 +2008,70 @@
     "selected_for_website": true,
     "alternative": true,
     "selection_reason": "December 1, 2026: owner asked for alternatives on the next most-reported stages; clear found that differs from the current lineup."
+  },
+  {
+    "source_message_id": "1569259882853433366",
+    "stage_start": 40,
+    "stage_end": 40,
+    "caption_stage_numbers": [
+      40
+    ],
+    "website_stage_numbers": [
+      40
+    ],
+    "screenshot_displayed_stage": "31-41",
+    "screenshot_enemy_level": null,
+    "tatari_level": 618,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lv 618",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "Posting author retained; no separate creator identified.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        "boldclaw",
+        "serrabloom",
+        "ospisces",
+        null,
+        null
+      ],
+      [
+        "blitzmane",
+        "cheerlet",
+        null,
+        "charflutter",
+        null
+      ],
+      [
+        "magnedart",
+        "funglet",
+        "tideon",
+        "waveflutter",
+        "azurion"
+      ],
+      [
+        "solaflora",
+        null,
+        "sonarbat",
+        "clangnaga",
+        "zenscarab"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; no lower-level clear than Casey's Lv.600 was found, so this Lv.618 clear is added because it swaps five units (Magnedart, Funglet, Cheerlet, Sonarbat, Zenscarab) for Casey's Zapantler, Hyphoria, Cheerspring, Synthhog and Capobeetle. All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot. Blitzmane wears a goggles costume, Charflutter a flower costume, Serrabloom a teal costume and Solaflora and Zenscarab hats; catalog standard models are shown. Row 4 is empty.",
+    "stage_assignment_basis": "Author's literal caption (31-40); the screenshot shows 31-41, the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 4, 2026: owner asked for alternatives on the stages still drawing the most \"Can't pass this stage?\" reports; clear found that differs from the current lineup."
   }
 ]

@@ -1842,5 +1842,70 @@
     "selected_for_website": true,
     "alternative": true,
     "selection_reason": "December 1, 2026: owner asked for alternatives on the next most-reported stages; clear found that differs from the current lineup."
+  },
+  {
+    "source_message_id": "1561980162701135922",
+    "stage_start": 80,
+    "stage_end": 80,
+    "caption_stage_numbers": [
+      80
+    ],
+    "website_stage_numbers": [
+      80
+    ],
+    "screenshot_displayed_stage": "33-1",
+    "screenshot_enemy_level": null,
+    "tatari_level": 647,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl 647",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "Posting author retained; no separate creator identified.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "blitzmane",
+        "lickflicker",
+        "frostique",
+        "serrabloom",
+        null
+      ],
+      [
+        "magnedart",
+        "charflutter",
+        "funglet",
+        "cheerspring",
+        null
+      ],
+      [
+        "clangnaga",
+        "silversear",
+        "tideon",
+        "waveflutter",
+        "azurion"
+      ],
+      [
+        null,
+        "solaflora",
+        "capypapa",
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; lower-level clear (Lv.647) that differs from Antzer's Lv.684 lineup. All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot (33-1 shown; the second image shows 33-5 with the same board). The caption also names 33-1 – 33-4; only 32-80 is added here.",
+    "stage_assignment_basis": "Only 32-80 from the author's caption is added in this chapter; the screenshot shows the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 4, 2026: owner asked for alternatives on the stages still drawing the most \"Can't pass this stage?\" reports; clear found that differs from the current lineup."
   }
 ]

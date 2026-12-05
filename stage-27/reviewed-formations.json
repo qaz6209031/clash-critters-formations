@@ -4819,5 +4819,78 @@
     "replaces_website_source_message_ids": [
       "1546912104207089755"
     ]
+  },
+  {
+    "source_message_id": "1568226095411626095",
+    "stage_start": 35,
+    "stage_end": 39,
+    "caption_stage_numbers": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "website_stage_numbers": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "screenshot_displayed_stage": "27-40",
+    "screenshot_enemy_level": null,
+    "tatari_level": 527,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "Level 527",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "Posting author retained; no separate creator identified.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "voltling",
+        "dreadclaw",
+        "serrabloom",
+        "blitzmane",
+        "swaystroll"
+      ],
+      [
+        "magnedart",
+        "charflutter",
+        "funglet",
+        "cheerlet",
+        "ospisces"
+      ],
+      [
+        "surgehoof",
+        "azurion",
+        "waveflutter",
+        "tideon",
+        "frostique"
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-requested alternative for a frequently reported stage; lower-level clear (Lv.527) posted after the October 21 update that differs from Faker1032's Lv.534 lineup. All 15 occupied cells and forms were matched to the planner catalog from the post-clear screenshot (Lv.527 cards). Several units wear costumes (Blitzmane goggles, Magnedart suit, Charflutter flower, Cheerlet skull plush, Azurion top hat, Dreadclaw cap, Swaystroll duck float, Frostique bow); catalog standard models are shown. Rows 0 and 1 are empty.",
+    "stage_assignment_basis": "Author's literal caption (27-35 – 27-39); the screenshot shows 27-40, the next stage after the clear.",
+    "selected_for_website": true,
+    "alternative": true,
+    "selection_reason": "December 4, 2026: owner asked for alternatives on the stages still drawing the most \"Can't pass this stage?\" reports; clear found that differs from the current lineup."
   }
 ]

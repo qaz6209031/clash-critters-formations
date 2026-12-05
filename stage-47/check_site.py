@@ -331,8 +331,8 @@ def main() -> None:
         fail(f"boss card counts differ between languages: {boss_cards}")
 
     for lang in LANGS:
-        if total_cards[lang] != 1828:
-            fail(f"{lang} chapter pages: expected 1828 total cards, found {total_cards[lang]}")
+        if total_cards[lang] != 1829:
+            fail(f"{lang} chapter pages: expected 1829 total cards, found {total_cards[lang]}")
 
     for page in pages_to_check:
         check_page(page)
