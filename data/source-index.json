@@ -35908,5 +35908,53 @@
     "channel_id": "1544627061736345690",
     "attachments": [],
     "local_image_path": null
+  },
+  {
+    "id": "1561980162701135922",
+    "text": "32-80 to 33-4 lvl 647 dojo 54444",
+    "display_name": "Greyfling",
+    "posted_at": "2026-10-20T05:51:30.976Z",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1549790575165972480/1561980162701135922",
+    "permalink_method": "Original message ID and thread read from the authenticated Discord website DOM; posted_at derived from the message snowflake.",
+    "channel_id": "1549790575165972480",
+    "source_thread": "Chapter 20 and onwards",
+    "attachments": [],
+    "local_image_path": null
+  },
+  {
+    "id": "1568226095411626095",
+    "text": "27-35, 27-36, 27-37, 27-38, 27-39 Level 527 44444",
+    "display_name": "αdαѕтrα",
+    "posted_at": "2026-11-06T11:30:37.378Z",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1567843847386439830/1568226095411626095",
+    "permalink_method": "Original message ID and thread read from the authenticated Discord website DOM; posted_at derived from the message snowflake.",
+    "channel_id": "1567843847386439830",
+    "source_thread": "AdAstra | Chapter 27 onwards (Underleveled)",
+    "attachments": [],
+    "local_image_path": null
+  },
+  {
+    "id": "1569259882853433366",
+    "text": "31-40 lv 618",
+    "display_name": "Trun",
+    "posted_at": "2026-11-09T07:58:31.511Z",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1514595927489515570/1569259882853433366",
+    "permalink_method": "Original message ID and thread read from the authenticated Discord website DOM; posted_at derived from the message snowflake.",
+    "channel_id": "1514595927489515570",
+    "source_thread": "7-50 to 39-80 reference",
+    "attachments": [],
+    "local_image_path": null
+  },
+  {
+    "id": "1562754458620796968",
+    "text": "lvl171 9-66 > 9-69 retry until pass",
+    "display_name": "yangHGI",
+    "posted_at": "2026-10-22T09:08:17.509Z",
+    "source_message_url": "https://discord.com/channels/1343763804349267989/1561259388663107604/1562754458620796968",
+    "permalink_method": "Original message ID and thread read from the authenticated Discord website DOM; posted_at derived from the message snowflake.",
+    "channel_id": "1561259388663107604",
+    "source_thread": "Story line up",
+    "attachments": [],
+    "local_image_path": null
   }
 ]

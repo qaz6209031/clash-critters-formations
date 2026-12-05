@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-04",
+    "en": [
+      "Chapter 9: added a lineup for 9-66 – 9-69 (Lv.171), which were missing.",
+      "Alternative lineups for the most-reported stages: 27-35 – 27-39 (Lv.527), 31-40 (Lv.618, swaps in lower-tier units) and 32-80 (Lv.647)."
+    ],
+    "zh-hant": [
+      "第 9 章：補上原本缺少的 9-66 – 9-69 陣容（等級 171）。",
+      "為回報最多的關卡加入替代陣容：27-35 – 27-39（等級 527）、31-40（等級 618，改用較低階的角色）、32-80（等級 647）。"
+    ],
+    "ko": [
+      "9장: 빠져 있던 9-66 – 9-69 편성(Lv.171)을 추가했습니다.",
+      "가장 많이 신고된 스테이지에 대체 편성 추가: 27-35 – 27-39(Lv.527), 31-40(Lv.618, 더 낮은 티어 유닛 사용), 32-80(Lv.647)."
+    ],
+    "vi": [
+      "Chương 9: thêm đội hình cho 9-66 – 9-69 (Lv.171) trước đây còn thiếu.",
+      "Thêm đội hình thay thế cho các màn bị báo nhiều nhất: 27-35 – 27-39 (Lv.527), 31-40 (Lv.618, dùng tatari bậc thấp hơn) và 32-80 (Lv.647)."
+    ]
+  },
+  {
     "date": "2026-12-02",
     "en": [
       "Chapters 74–75: added Casey's newest lineups for 74-60 – 75-61 (Lv.1673–1809), replacing higher-level ones. Stages 75-62 onward keep their previous lineups."

@@ -1381,5 +1381,75 @@
     "replaces_website_source_message_ids": [
       "1557681419642339359"
     ]
+  },
+  {
+    "source_message_id": "1562754458620796968",
+    "stage_start": 66,
+    "stage_end": 69,
+    "caption_stage_numbers": [
+      66,
+      67,
+      68,
+      69
+    ],
+    "website_stage_numbers": [
+      66,
+      67,
+      68,
+      69
+    ],
+    "screenshot_displayed_stage": "9-70",
+    "screenshot_enemy_level": null,
+    "tatari_level": 171,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "lvl171",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshot.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "Posting author retained; no separate creator identified.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        "pyrohound"
+      ],
+      [
+        "cobbledon",
+        "rizzler",
+        "stalkerix",
+        "electroar",
+        "firecoil"
+      ],
+      [
+        "turtuff",
+        "cheerlet",
+        null,
+        "bubbit",
+        "azurion"
+      ],
+      [
+        "zapooch",
+        "frostique",
+        "frugagon",
+        "sparkdoe",
+        null
+      ],
+      [
+        "zapuni",
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Visually reviewed exact forms and 25 grid positions against the planner catalog from the post-clear screenshot (9-70 shown, Lv.171 cards). The author notes the clear may need retries.",
+    "stage_assignment_basis": "Author's literal caption (9-66 > 9-69); the screenshot shows 9-70, the next stage after the clear.",
+    "selected_for_website": true,
+    "selection_reason": "December 4, 2026: two viewers asked for the missing 9-66 – 9-69; lowest-level clear found for these stages (Lv.171), posted after the chapter's publication cutoff."
   }
 ]
