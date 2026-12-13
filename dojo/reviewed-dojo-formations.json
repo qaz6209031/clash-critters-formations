@@ -990,8 +990,8 @@
         null
       ]
     ],
-    "notes": "Author: retry 7-10 if the first attempt fails.",
-    "selected_for_website": true
+    "notes": "Author: retry 7-10 if the first attempt fails. December 12, 2026: removed from the website at the owner's request; Layios's lineup (1572102938279551116) is now the only Water Dojo 7 card. Record archived.",
+    "selected_for_website": false
   },
   {
     "element": "water",
@@ -1044,9 +1044,8 @@
         null
       ]
     ],
-    "notes": "Alternative lineup added at the owner's request (November 29, 2026): T4 Cribking, Morphanessa and Frostluna (glitter) with Seaswirl T3 and Boldclaw T2. Author caption: 7-1 to 7-10. Rows read from the floor tiles of the 7-10 setup screenshot.",
-    "selected_for_website": true,
-    "alternative": true
+    "notes": "Alternative lineup added at the owner's request (November 29, 2026): T4 Cribking, Morphanessa and Frostluna (glitter) with Seaswirl T3 and Boldclaw T2. Author caption: 7-1 to 7-10. Rows read from the floor tiles of the 7-10 setup screenshot. December 12, 2026: became the primary Water Dojo 7 lineup after OhWellOMG's was removed at the owner's request.",
+    "selected_for_website": true
   },
   {
     "element": "fire",
