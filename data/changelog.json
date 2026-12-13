@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-12",
+    "en": [
+      "16-80: a lower-level lineup (Lv.282) is now the default; the previous Lv.299 lineup stays behind the arrow as an alternative.",
+      "Water Dojo 7: removed OhWellOMG's lineup; Layios's lineup is now the one shown."
+    ],
+    "zh-hant": [
+      "16-80：改用等級更低的陣容（Lv.282）作為預設，原本的 Lv.299 陣容可用箭頭切換為替代陣容。",
+      "水道館 7：移除 OhWellOMG 的陣容，改顯示 Layios 的陣容。"
+    ],
+    "ko": [
+      "16-80: 더 낮은 레벨(Lv.282) 편성을 기본으로 변경했습니다. 기존 Lv.299 편성은 화살표로 대체 편성으로 볼 수 있습니다.",
+      "물 도장 7: OhWellOMG의 편성을 삭제하고 Layios의 편성을 표시합니다."
+    ],
+    "vi": [
+      "16-80: đội hình cấp thấp hơn (Lv.282) giờ là mặc định; đội hình Lv.299 trước đây vẫn xem được bằng mũi tên như đội hình thay thế.",
+      "Võ đường Nước 7: đã gỡ đội hình của OhWellOMG; giờ hiển thị đội hình của Layios."
+    ]
+  },
+  {
     "date": "2026-12-04",
     "en": [
       "Chapter 9: added a lineup for 9-66 – 9-69 (Lv.171), which were missing.",

@@ -1830,7 +1830,7 @@
     "notes": "Occupied cells and exact visible forms were manually matched to the planner catalog; empty cells are preserved. Only explicitly captioned stages are claimed. The screenshot’s displayed stage is retained separately; no extra cleared stage is inferred. Rechecked on October 12, 2026 after website feedback; corrected transcription cells are recorded in extraction_corrections.",
     "stage_assignment_basis": "Only explicitly captioned stages are claimed. The screenshot’s displayed stage is retained separately; no extra cleared stage is inferred.",
     "selected_for_website": true,
-    "selection_reason": "Lowest supported level among these inspected, visually reviewed candidates, using only explicitly captioned stages; exhaustive server-wide comparison was waived.",
+    "selection_reason": "Previously the 16-80 default; kept as an alternative card behind the toggle after it became the most-reported stage (December 12, 2026).",
     "caption_stage_numbers_original": [
       80
     ],
@@ -1851,6 +1851,74 @@
           }
         ]
       }
+    ],
+    "alternative": true
+  },
+  {
+    "source_message_id": "1569169691040161892",
+    "stage_start": 80,
+    "stage_end": 80,
+    "caption_stage_numbers": [
+      80
+    ],
+    "screenshot_displayed_stage": "17-1",
+    "screenshot_enemy_level": 436,
+    "tatari_level": 282,
+    "tatari_level_source": "message_text",
+    "tatari_level_quote": "Lvl 282",
+    "tatari_level_basis": "Level explicitly stated in this source message; matches the unit cards in its own screenshots.",
+    "level_from_original_post_clear_screenshot": true,
+    "credited_player_name": null,
+    "credit_basis": "Posting author retained; no separate creator identified.",
+    "capture_type": "post_clear",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "blitzmane",
+        "boldclaw",
+        "rizzler",
+        "stalkerix",
+        "ospisces"
+      ],
+      [
+        "cluckeroo",
+        "synthhog",
+        "rockshell",
+        "cheerlet",
+        null
+      ],
+      [
+        "voltfawn",
+        "azurion",
+        "waveflutter",
+        "rockwu",
+        "frostique"
+      ],
+      [
+        null,
+        null,
+        null,
+        "frugagon",
+        null
+      ]
+    ],
+    "deployed_count": 15,
+    "needs_review": false,
+    "notes": "Owner-selected default for 16-80 after it became the most-reported stage. All 15 occupied cells and forms were matched to the planner catalog from the first image, the post-clear screenshot (17-1 shown, enemy Lvl 436). The second image is a different 16-80 setup the author calls the alternate path that needs a much higher level; it is not used. The author says even with a T3 Dewgrub (Waveflutter) the clear needs retries.",
+    "stage_assignment_basis": "Only explicitly captioned stages are claimed. The screenshot’s displayed stage is retained separately; no extra cleared stage is inferred.",
+    "selected_for_website": true,
+    "selection_reason": "Owner-selected default for 16-80 on December 12, 2026: lowest-level (282) 16-80 clear found that differs from the previous Lv.299 lineup, which stays available as the alternative card.",
+    "caption_stage_numbers_original": [
+      80
+    ],
+    "website_stage_numbers": [
+      80
     ]
   },
   {
