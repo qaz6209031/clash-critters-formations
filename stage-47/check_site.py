@@ -106,6 +106,7 @@ def check_page(path: Path) -> None:
     is_chapter = "chapter" in rel.parts
     is_dojo = "dojo" in rel.parts
     is_boss = "boss" in rel.parts
+    is_goldrush = "gold-rush" in rel.parts
     is_home = rel == lang_dir(Path("."), page_lang) / "index.html"
     if f'<html lang="{LANG_INFO[page_lang]["code"]}">' not in text:
         fail(f"{rel}: expected <html lang=\"{LANG_INFO[page_lang]['code']}\">")
@@ -123,14 +124,16 @@ def check_page(path: Path) -> None:
         fail(f"{rel}: old language link row still present")
     has_feedback = 'id="feedback-form"' in text
     is_updates = rel.name == "updates.html"
-    if (is_chapter or is_home or is_dojo or is_boss or is_updates) != has_feedback:
-        fail(f"{rel}: feedback form should appear on home, chapter, dojo, boss and updates pages only")
+    if (is_chapter or is_home or is_dojo or is_boss or is_goldrush or is_updates) != has_feedback:
+        fail(f"{rel}: feedback form should appear on home, chapter, dojo, boss, gold rush and updates pages only")
     if 'class="theme-toggle"' not in text:
         fail(f"{rel}: header dark-mode toggle missing")
     if 'class="dojo-nav-link"' not in text:
         fail(f"{rel}: header Dojo link missing")
     if f'class="dojo-nav-link boss-nav-link" href="{prefix}/boss/"' not in text:
         fail(f"{rel}: header Boss link missing")
+    if f'class="dojo-nav-link goldrush-nav-link" href="{prefix}/gold-rush/"' not in text:
+        fail(f"{rel}: header Gold Rush link missing")
     if f'href="{prefix}/updates.html"' not in text:
         fail(f"{rel}: footer Updates link missing")
     if is_home and 'class="whats-new"' not in text:

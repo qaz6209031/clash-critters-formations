@@ -258,6 +258,7 @@
     .boss-grid .chapter-name { font-size: var(--text-xl); }
     .boss-intro { max-width: 64ch; margin: 0 0 var(--space-lg); color: var(--color-muted); font-size: var(--text-md); line-height: 1.5; }
     .boss-tabs + .boss-intro { margin-top: var(--space-xs); }
+    .goldrush-note { padding: 0 var(--space-lg) var(--space-sm); font-size: var(--text-sm); line-height: 1.45; color: var(--color-ink-2); }
     .dojo-card[data-dojo="lightning"] { --board: color-mix(in oklab, var(--color-lightning) 70%, var(--color-paper-2)); --cell-a: color-mix(in oklab, var(--color-lightning) 16%, var(--color-card)); --cell-b: color-mix(in oklab, var(--color-lightning) 28%, var(--color-card)); }
 
 
@@ -418,7 +419,7 @@
       .dojo-tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: var(--space-xs); margin-bottom: var(--space-md); }
       .dojo-tab { flex-shrink: 0; min-height: 44px; padding: 0 var(--space-md); }
       h2.stage-title { padding-left: var(--space-md); font-size: var(--text-lg); }
-      .poster { padding-inline: var(--space-md); }
+      .poster, .goldrush-note { padding-inline: var(--space-md); }
       .board { margin-inline: var(--space-xs); margin-bottom: var(--space-xs); padding: var(--space-2xs); gap: var(--space-3xs); border-radius: var(--radius-input); }
       .cell { border-radius: var(--space-xs); }
       .dojo-card h3.stage-title { flex-direction: column; gap: var(--space-2xs); padding: var(--space-sm) var(--space-sm) 0; font-size: var(--text-md); }
@@ -433,6 +434,10 @@
       .lang-picker .globe { display: none; }
       .lang-picker select { padding-left: var(--space-sm); }
       .dojo-nav-link { padding: 0 var(--space-sm); font-size: var(--text-sm); }
+      /* Narrow phones: the chapter picker gets its own row; Dojo, Boss and Gold Rush share the next. */
+      .chapter-picker { flex-wrap: wrap; }
+      .chapter-picker .select-wrap { flex: 1 0 100%; }
+      .chapter-picker .dojo-nav-link { flex: 1 1 0; justify-content: center; }
       .theme-toggle { width: 40px; }
     }
     @media (pointer: coarse) {
@@ -448,7 +453,7 @@
       <div class="header-top">
         <a class="site-title" href="/zh-hant/"><img src="/favicon-tatari.png" alt="" width="40" height="40"><span class="site-name">Critter Formations</span></a>
         <div class="header-aside">
-          <div class="donation-links" role="group" aria-label="Support this guide">
+          <div class="donation-links" role="group" aria-label="支持本站">
             <span class="donation-label">覺得這些陣容有幫助嗎？</span>
             <a class="donation-link" href="https://www.paypal.com/donate/?business=9B232DHXN8ME4&amp;item_name=Critter%20Formations&amp;currency_code=USD" target="_blank" rel="noopener noreferrer" aria-label="透過 PayPal 請我喝杯咖啡（在新分頁開啟）"><span class="donation-text-desktop">請我喝杯咖啡</span><span class="donation-text-mobile">贊助</span></a>
           </div>
@@ -465,13 +470,14 @@
           <label for="chapter-select">章節</label>
           <span class="select-wrap"><select id="chapter-select"><option value="1">第 1 章</option><option value="2">第 2 章</option><option value="3">第 3 章</option><option value="4">第 4 章</option><option value="5">第 5 章</option><option value="6">第 6 章</option><option value="7">第 7 章</option><option value="8">第 8 章</option><option value="9">第 9 章</option><option value="10">第 10 章</option><option value="11">第 11 章</option><option value="12">第 12 章</option><option value="13">第 13 章</option><option value="14">第 14 章</option><option value="15">第 15 章</option><option value="16">第 16 章</option><option value="17">第 17 章</option><option value="18">第 18 章</option><option value="19">第 19 章</option><option value="20">第 20 章</option><option value="21">第 21 章</option><option value="22">第 22 章</option><option value="23">第 23 章</option><option value="24">第 24 章</option><option value="25">第 25 章</option><option value="26">第 26 章</option><option value="27">第 27 章</option><option value="28">第 28 章</option><option value="29">第 29 章</option><option value="30">第 30 章</option><option value="31">第 31 章</option><option value="32">第 32 章</option><option value="33">第 33 章</option><option value="34">第 34 章</option><option value="35">第 35 章</option><option value="36">第 36 章</option><option value="37">第 37 章</option><option value="38">第 38 章</option><option value="39">第 39 章</option><option value="40">第 40 章</option><option value="41">第 41 章</option><option value="42">第 42 章</option><option value="43">第 43 章</option><option value="44">第 44 章</option><option value="45">第 45 章</option><option value="46">第 46 章</option><option value="47">第 47 章</option><option value="48">第 48 章</option><option value="49">第 49 章</option><option value="50">第 50 章</option><option value="51">第 51 章</option><option value="52">第 52 章</option><option value="53">第 53 章</option><option value="54">第 54 章</option><option value="55">第 55 章</option><option value="56">第 56 章</option><option value="57">第 57 章</option><option value="58">第 58 章</option><option value="59">第 59 章</option><option value="60">第 60 章</option><option value="61">第 61 章</option><option value="62">第 62 章</option><option value="63">第 63 章</option><option value="64">第 64 章</option><option value="65">第 65 章</option><option value="66">第 66 章</option><option value="67">第 67 章</option><option value="68">第 68 章</option><option value="69">第 69 章</option><option value="70">第 70 章</option><option value="71">第 71 章</option><option value="72">第 72 章</option><option value="73">第 73 章</option><option value="74">第 74 章</option><option value="75">第 75 章</option><option value="76">第 76 章</option><option value="77">第 77 章</option><option value="78">第 78 章</option><option value="79">第 79 章</option></select><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
           <a class="dojo-nav-link" href="/zh-hant/dojo/">道場</a>
-          <a class="dojo-nav-link boss-nav-link" href="/zh-hant/boss/">Boss</a>
+          <a class="dojo-nav-link boss-nav-link" href="/zh-hant/boss/">首領</a>
+          <a class="dojo-nav-link goldrush-nav-link" href="/zh-hant/gold-rush/">淘金熱</a>
         </div>
       </div>
       <p id="chapter-status" class="sr-only" role="status" aria-live="polite"></p>
     </div>
   </header>
-  <main id="formations" class="container" aria-label="Stage formations">
+  <main id="formations" class="container" aria-label="關卡陣容">
     <h1>隱私權政策</h1>
     <div class="privacy-content"><section><h2>概述</h2><p>Critter Formations 是一個靜態網站，沒有帳號，也沒有自己的伺服器端程式。本頁說明您造訪網站或送出意見回饋時，會收集哪些有限的資料。</p></section><section><h2>託管（GitHub Pages）</h2><p>本網站託管於 GitHub Pages。GitHub 可能基於安全目的記錄訪客的 IP 位址與請求資料。請參閱 GitHub 的<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">一般隱私權聲明</a>。</p></section><section><h2>分析（Google Analytics 4）</h2><p>本網站使用 Google Analytics 4 了解流量並改善內容。GA4 會設定 <code>_ga</code> 等 Cookie，並收集使用資料，包括瀏覽的頁面、大致位置及裝置／瀏覽器資訊。請參閱 Google 的<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">合作夥伴網站政策</a>。您可以使用 <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics 停用瀏覽器外掛程式</a>選擇退出。</p></section><section><h2>廣告（Google AdSense）</h2><p>本網站顯示 Google AdSense 廣告，以支付營運成本。Google 及其合作夥伴會使用 Cookie，依據您造訪本網站及其他網站的紀錄提供廣告，並衡量廣告成效。詳見<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 如何在廣告中使用 Cookie</a>。您可以在<a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google 廣告設定</a>關閉個人化廣告，或到 <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">aboutads.info</a> 停用部分第三方廣告商的 Cookie。歐洲經濟區、英國與瑞士的訪客，在顯示個人化廣告前會先被詢問是否同意。</p></section><section><h2>贊助（PayPal）</h2><p>贊助按鈕會連到 PayPal，由 PayPal 依其<a href="https://www.paypal.com/myaccount/privacy/privacyStatementFull" target="_blank" rel="noopener noreferrer">隱私權政策</a>處理付款。本網站不會看到您的信用卡或付款資訊。</p></section><section><h2>Discord 連結</h2><p>卡片標題與發布者名稱會連到作為資料來源的 Discord 原始貼文。造訪這些連結時，適用 Discord 自己的隱私權規範。</p></section><section><h2>意見回饋（Supabase）</h2><p>意見回饋表單會將您的星等評分、留言、選填的電子郵件、您所在的頁面與網站語言，傳送到由 <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase</a> 託管的資料庫。這些回饋只用於改善本網站，絕不會公開或販售。如果不需要回覆，請將電子郵件欄位留空。</p><p>每個陣容下方的「打不過這關？」按鈕，會把陣容、您選擇的關卡（若有選），連同所在頁面與網站語言，傳送到同一個資料庫。這些回報只用來找出需要重新檢查的陣容。</p></section><section><h2>無帳號、不販售資料</h2><p>本網站不需要帳號，也不販售資料。除了您主動送出的意見回饋之外，本網站不儲存任何個人資料。</p></section><section><h2>聯絡方式</h2><p>對本政策有任何疑問，歡迎提交 <a href="https://github.com/qaz6209031/clash-critters-formations/issues" target="_blank" rel="noopener noreferrer">GitHub issue</a>。</p></section><section><h2>生效日期</h2><p>2026 年 11 月 26 日。</p></section></div>
     
@@ -480,7 +486,7 @@
     <div class="container footer-inner">
       <p>非官方粉絲自製內容，與 Farlight 無關，亦未獲 Farlight 認可。</p>
       <p>Clash of Critters（塔塔冒險隊）為其各自所有者的商標。</p>
-      <nav aria-label="Footer">
+      <nav aria-label="頁尾">
         <a href="/zh-hant/updates.html">更新紀錄</a>
         <a href="/zh-hant/privacy.html">隱私權政策</a>
         <a href="https://github.com/qaz6209031/clash-critters-formations" target="_blank" rel="noopener noreferrer">GitHub</a>

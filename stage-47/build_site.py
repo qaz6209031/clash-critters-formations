@@ -774,6 +774,15 @@ BOSSES = {
     "road-bully": "Road Bully",
     "pop-star": "Pop Star",
 }
+# Translated boss names; languages without an entry show the English name.
+BOSS_NAMES_LOCAL = {
+    "zh-hant": {"frankenfish": "科學怪魚", "tipsy-zobo": "微醺佐波", "dean-zobo": "佐波院長",
+                "road-bully": "馬路惡霸", "pop-star": "流行巨星"},
+}
+
+
+def boss_name(slug: str, lang: str) -> str:
+    return BOSS_NAMES_LOCAL.get(lang, {}).get(slug, BOSSES[slug])
 # Tile colour per boss: the boss's element, reusing the dojo element palette.
 BOSS_ELEMENTS = {"frankenfish": "water", "pop-star": "lightning", "road-bully": "rock",
                  "tipsy-zobo": "fire", "dean-zobo": "grass"}
@@ -800,23 +809,23 @@ BOSS_STRINGS = {
         "og_alt_boss": "{boss} Boss Challenge lineups preview",
     },
     "zh-hant": {
-        "boss_nav": "Boss",
-        "boss_heading": "Boss 挑戰",
-        "boss_intro": "每個 Boss 都有難度 1–100。通過難度 100 後會進入無盡模式，改以總傷害排名。陣容依角色等級排序，請先參考和你等級最接近的那一組。",
+        "boss_nav": "首領",
+        "boss_heading": "首領挑戰",
+        "boss_intro": "每個首領都有難度 1–100。通過難度 100 後會進入無盡模式，改以總傷害排名。陣容依角色等級排序，請先參考和你等級最接近的那一組。",
         "boss_count": "{cards} 組陣容 · Lv.{lo}–{hi}",
         "boss_count_one": "1 組陣容 · Lv.{lo}",
-        "boss_index_title": "塔塔冒險隊 Boss 挑戰陣容 | Critter Formations",
-        "boss_index_description": "塔塔冒險隊（Clash of Critters）Frankenfish、Pop Star、Road Bully、Tipsy Zobo、Dean Zobo 的 Boss 挑戰陣容，依等級排序，附玩家原始貼文連結。",
-        "boss_index_h1": "Boss 挑戰陣容",
-        "boss_title": "塔塔冒險隊 {boss} Boss 挑戰陣容 | Critter Formations",
-        "boss_description": "塔塔冒險隊 {boss} 的 {cards} 組 Boss 挑戰陣容（Lv.{lo}–{hi}），附 Discord 原始貼文連結。",
+        "boss_index_title": "塔塔冒險隊首領挑戰陣容 | Critter Formations",
+        "boss_index_description": "塔塔冒險隊（Clash of Critters）科學怪魚、流行巨星、馬路惡霸、微醺佐波、佐波院長的首領挑戰陣容，依等級排序，附玩家原始貼文連結。",
+        "boss_index_h1": "首領挑戰陣容",
+        "boss_title": "塔塔冒險隊{boss}首領挑戰陣容 | Critter Formations",
+        "boss_description": "塔塔冒險隊{boss}的 {cards} 組首領挑戰陣容（Lv.{lo}–{hi}），附 Discord 原始貼文連結。",
         "boss_h1": "{boss} 陣容",
         "boss_difficulty": "難度 {n}",
         "boss_endless": "無盡 · {damage}",
         "boss_result_title": "原作者用這組陣容的最佳成績",
         "boss_board_aria": "{boss} Lv.{level} 陣容：5×5，最上排為前排",
         "boss_level_title": "角色等級 {level}",
-        "og_alt_boss": "塔塔冒險隊 {boss} Boss 挑戰陣容預覽",
+        "og_alt_boss": "塔塔冒險隊{boss}首領挑戰陣容預覽",
     },
     "ko": {
         "boss_nav": "보스",
@@ -858,6 +867,99 @@ BOSS_STRINGS = {
     },
 }
 for _lang, _extra in BOSS_STRINGS.items():
+    STRINGS[_lang].update(_extra)
+
+# Gold Rush: lineups for attacking mirages and unclaimed tiles in the Gold Rush event.
+# Boards come from a lineup planner screenshot in a Discord guide; top row is the front.
+GOLDRUSH_FILE = ROOT.parent / "goldrush" / "reviewed-goldrush-formations.json"
+GOLDRUSH_REVIEWED = json.loads(GOLDRUSH_FILE.read_text())
+GOLDRUSH_VARIANTS = ("popular", "core", "author")
+GOLDRUSH_STRINGS = {
+    "en": {
+        "goldrush_nav": "Gold Rush",
+        "goldrush_heading": "Gold Rush",
+        "goldrush_intro": "Gold Rush lineups for attacking mirages and unclaimed tiles, which are computer-controlled opponents. Shield and debuff units keep HP loss low, so each attack scores more kills. All three come from jAred's guide in the Clash of Critters Discord and are lineup-planner screenshots, not battle screenshots. Top row is the front.",
+        "goldrush_title": "Clash of Critters Gold Rush Lineups | Critter Formations",
+        "goldrush_description": "Gold Rush lineups for Clash of Critters: the popular shield formation, its core units and a guide author's own lineup, with links to the original Discord guide.",
+        "goldrush_h1": "Gold Rush Lineups",
+        "goldrush_variants": {"popular": "Popular lineup", "core": "Core units", "author": "Guide author's lineup"},
+        "goldrush_notes": {
+            "popular": "What most players run. A T4 mantis can replace the T4 monkey (Rockong).",
+            "core": "The 9 units the guide author says should not change. Add a T4 mantis or monkey in the top-right corner and fill the rest freely; the author suggests the Cheerling line and Tideon for the back row.",
+            "author": "About 35 kills per attack on mirages and unclaimed tiles.",
+        },
+        "goldrush_board_aria": "{name}: 5 by 5 formation, top row is the front",
+        "goldrush_link_title": "Open the original guide on Discord",
+        "og_alt_goldrush": "Clash of Critters Gold Rush lineups preview",
+    },
+    "zh-hant": {
+        "goldrush_nav": "淘金熱",
+        "goldrush_heading": "淘金熱",
+        "goldrush_intro": "淘金熱活動中打幻影和無主地塊用的陣容，對手都是電腦。以護盾和減益單位為主，少掉血、每次攻擊能拿更多擊殺。三組都來自塔塔冒險隊 Discord 上 jAred 的攻略，是配陣工具的截圖，不是實戰畫面。最上排為前排。",
+        "goldrush_title": "塔塔冒險隊淘金熱陣容 | Critter Formations",
+        "goldrush_description": "塔塔冒險隊（Clash of Critters）淘金熱陣容：大眾版護盾陣、核心骨架與攻略作者自用版，附 Discord 原始攻略連結。",
+        "goldrush_h1": "淘金熱陣容",
+        "goldrush_variants": {"popular": "大眾版", "core": "核心骨架", "author": "攻略作者自用版"},
+        "goldrush_notes": {
+            "popular": "多數玩家使用的版本。T4 猴子（Rockong）可以換成 T4 螳螂。",
+            "core": "攻略作者認為不該換的 9 隻。右上角補一隻 T4 螳螂或猴子，其餘自由搭配；作者建議後排放 Cheerling 系和 Tideon。",
+            "author": "打幻影和無主地塊時，每次攻擊約 35 殺。",
+        },
+        "goldrush_board_aria": "{name}：5×5，最上排為前排",
+        "goldrush_link_title": "在 Discord 開啟原始攻略",
+        "og_alt_goldrush": "塔塔冒險隊淘金熱陣容預覽",
+    },
+    "ko": {
+        "goldrush_nav": "골드러시",
+        "goldrush_heading": "골드러시",
+        "goldrush_intro": "미라지와 주인 없는 타일(컴퓨터 상대)을 공격할 때 쓰는 골드러시 진형입니다. 보호막과 디버프 유닛으로 체력 손실을 줄여 공격마다 더 많은 처치를 얻습니다. 세 진형 모두 Clash of Critters Discord에 올라온 jAred의 가이드에서 가져왔으며, 실전 화면이 아닌 진형 플래너 스크린샷입니다. 맨 위 줄이 전열입니다.",
+        "goldrush_title": "Clash of Critters 골드러시 진형 | Critter Formations",
+        "goldrush_description": "Clash of Critters 골드러시 진형: 많이 쓰는 보호막 진형, 핵심 유닛, 가이드 작성자의 진형과 원본 Discord 가이드 링크.",
+        "goldrush_h1": "골드러시 진형",
+        "goldrush_variants": {"popular": "많이 쓰는 진형", "core": "핵심 유닛", "author": "가이드 작성자 진형"},
+        "goldrush_notes": {
+            "popular": "대부분의 플레이어가 쓰는 진형입니다. T4 원숭이(Rockong) 대신 T4 사마귀를 써도 됩니다.",
+            "core": "가이드 작성자가 바꾸지 말라고 한 9마리입니다. 오른쪽 위 모서리에 T4 사마귀나 원숭이를 넣고 나머지는 자유롭게 채우세요. 작성자는 뒷줄에 Cheerling 계열과 Tideon을 추천합니다.",
+            "author": "미라지와 주인 없는 타일을 공격할 때 공격당 약 35킬.",
+        },
+        "goldrush_board_aria": "{name}: 5×5, 맨 위 줄이 전열",
+        "goldrush_link_title": "Discord에서 원본 가이드 열기",
+        "og_alt_goldrush": "Clash of Critters 골드러시 진형 미리보기",
+    },
+    "vi": {
+        "goldrush_nav": "Gold Rush",
+        "goldrush_heading": "Gold Rush",
+        "goldrush_intro": "Đội hình Gold Rush để đánh ảo ảnh (mirage) và ô đất chưa có chủ, đối thủ đều do máy điều khiển. Các tatari tạo khiên và gây hiệu ứng bất lợi giúp mất ít máu, nên mỗi lượt đánh được nhiều lượt hạ hơn. Cả ba đội hình lấy từ hướng dẫn của jAred trên Discord Clash of Critters, là ảnh chụp công cụ xếp đội hình, không phải ảnh trận đấu. Hàng trên cùng là hàng đầu.",
+        "goldrush_title": "Đội hình Gold Rush Clash of Critters | Critter Formations",
+        "goldrush_description": "Đội hình Gold Rush trong Clash of Critters: đội hình khiên phổ biến, các tatari cốt lõi và đội hình của tác giả hướng dẫn, kèm liên kết hướng dẫn gốc trên Discord.",
+        "goldrush_h1": "Đội hình Gold Rush",
+        "goldrush_variants": {"popular": "Đội hình phổ biến", "core": "Tatari cốt lõi", "author": "Đội hình của tác giả"},
+        "goldrush_notes": {
+            "popular": "Đội hình đa số người chơi dùng. Có thể thay khỉ T4 (Rockong) bằng bọ ngựa T4.",
+            "core": "9 tatari mà tác giả cho là không nên đổi. Thêm bọ ngựa hoặc khỉ T4 ở góc trên bên phải, phần còn lại tự chọn; tác giả gợi ý hàng sau dùng dòng Cheerling và Tideon.",
+            "author": "Khoảng 35 lượt hạ mỗi lần đánh ảo ảnh và ô đất chưa có chủ.",
+        },
+        "goldrush_board_aria": "{name}: 5×5, hàng trên cùng là hàng đầu",
+        "goldrush_link_title": "Mở hướng dẫn gốc trên Discord",
+        "og_alt_goldrush": "Xem trước đội hình Gold Rush Clash of Critters",
+    },
+}
+for _lang, _extra in GOLDRUSH_STRINGS.items():
+    STRINGS[_lang].update(_extra)
+
+# Card labels that English pages build from the review notes. Other languages show a short
+# translated level tooltip instead of the English review notes.
+CARD_LABEL_STRINGS = {
+    "en": {"glitter": "Glitter", "level_unknown": "Unknown", "level_part": "{stage}: Tatari {level}",
+           "support_label": "Support this guide", "main_label": "Stage formations", "footer_nav_label": "Footer"},
+    "zh-hant": {"glitter": "閃亮", "level_unknown": "未知", "level_part": "{stage}：角色等級 {level}",
+                "support_label": "支持本站", "main_label": "關卡陣容", "footer_nav_label": "頁尾"},
+    "ko": {"glitter": "Glitter", "level_unknown": "알 수 없음", "level_part": "{stage}: 크리터 레벨 {level}",
+           "support_label": "이 사이트 후원하기", "main_label": "스테이지 진형", "footer_nav_label": "바닥글"},
+    "vi": {"glitter": "Glitter", "level_unknown": "Không rõ", "level_part": "{stage}: Cấp tatari {level}",
+           "support_label": "Ủng hộ trang này", "main_label": "Đội hình màn chơi", "footer_nav_label": "Chân trang"},
+}
+for _lang, _extra in CARD_LABEL_STRINGS.items():
     STRINGS[_lang].update(_extra)
 
 # Owner-written change log shown on /updates.html and summarised on the home page.
@@ -907,6 +1009,8 @@ def page_path(lang: str, page_type: str, chapter: int | None = None) -> str:
     if page_type == "boss":
         # For boss pages the "chapter" argument carries the boss slug.
         return f"{prefix}/boss/{chapter}/"
+    if page_type == "goldrush":
+        return f"{prefix}/gold-rush/"
     raise ValueError(page_type)
 
 
@@ -1007,7 +1111,7 @@ def render_shell(template: str, lang: str, page_type: str, *, title: str, descri
         + (' selected' if l == lang else '')
         + f'>{html.escape(LANG_INFO[l]["native"])}</option>'
         for l in LANGS)
-    show_feedback = page_type in ("home", "chapter", "dojo_index", "dojo", "boss_index", "boss", "updates")
+    show_feedback = page_type in ("home", "chapter", "dojo_index", "dojo", "boss_index", "boss", "goldrush", "updates")
     is_dojo = page_type in ("dojo_index", "dojo")
     is_boss = page_type in ("boss_index", "boss")
     footer_lang_links = "\n      ".join(
@@ -1039,6 +1143,9 @@ def render_shell(template: str, lang: str, page_type: str, *, title: str, descri
                      + (' aria-current="page"' if page_type == "boss_index" else '')
                      + (' data-active="true"' if is_boss else '')
                      + f'>{html.escape(S["boss_nav"])}</a>'),
+        "GOLDRUSH_NAV": (f'<a class="dojo-nav-link goldrush-nav-link" href="{page_path(lang, "goldrush")}"'
+                         + (' aria-current="page" data-active="true"' if page_type == "goldrush" else '')
+                         + f'>{html.escape(S["goldrush_nav"])}</a>'),
         "DONATION_LABEL_TEXT": html.escape(S["donation_label"]),
         "DONATION_ARIA_TEXT": html.escape(S["donation_aria"], quote=True),
         "DONATION_DESKTOP_TEXT": html.escape(S["donation_desktop"]),
@@ -1054,6 +1161,9 @@ def render_shell(template: str, lang: str, page_type: str, *, title: str, descri
         "FOOTER_UPDATES_LABEL_TEXT": html.escape(S["footer_updates_label"]),
         "FOOTER_PRIVACY_LABEL_TEXT": html.escape(S["footer_privacy_label"]),
         "FOOTER_LANG_LINKS": footer_lang_links,
+        "SUPPORT_LABEL": html.escape(S["support_label"], quote=True),
+        "MAIN_LABEL": html.escape(S["main_label"], quote=True),
+        "FOOTER_NAV_LABEL": html.escape(S["footer_nav_label"], quote=True),
         "JS_CONFIG_JSON": json.dumps({
             "lang": lang,
             "langPrefix": lang_prefix(lang),
@@ -1143,7 +1253,7 @@ def render_card(group: dict, lang: str, is_first: bool) -> str:
             unit = unit_record(key, r, c)
             label = f'{unit["name"]} · T{unit["tier"]}'
             if unit["variant"] == "glitter":
-                label += " · Glitter"
+                label += " · " + S["glitter"]
             label += " · " + S["row_col"].format(row=r, column=c)
             loading_attr = "" if is_first else ' loading="lazy"'
             cells_html.append(
@@ -1155,6 +1265,13 @@ def render_card(group: dict, lang: str, is_first: bool) -> str:
             cells_html.append(f'<div class="cell" aria-label="{html.escape(empty_label)}"></div>')
     stage = group["stage_label"]
     card_id = group["card_id"]
+    level_text = group["level_text"].replace("Unknown", S["level_unknown"])
+    if lang != "en":
+        parts = (S["level_part"].format(stage=label, level=f"Lv.{lvl}" if lvl is not None else S["level_unknown"])
+                 for label, lvl in dict.fromkeys(group["level_parts"]))
+        level_title = html.escape(("；" if lang == "zh-hant" else "; ").join(parts), quote=True)
+    else:
+        level_title = group["level_title"]
     source = group["source"]
     board_aria = html.escape(S["board_aria"].format(stage=stage), quote=True)
     posted_date = format_posted_date(group["posted_at_min"], lang)
@@ -1177,7 +1294,7 @@ def render_card(group: dict, lang: str, is_first: bool) -> str:
         f'<h2 class="stage-title"><a href="{source["source_message_url"]}" target="_blank" rel="noopener noreferrer" '
         f'title="{html.escape(S["discord_link_title"], quote=True)}">{stage}</a>'
         f'<span class="card-meta">'
-        f'<span class="level" title="{group["level_title"]}" aria-label="{group["level_title"]}">{group["level_text"]}</span>'
+        f'<span class="level" title="{level_title}" aria-label="{level_title}">{html.escape(level_text)}</span>'
         f'<time class="posted" datetime="{html.escape(group["posted_at_min"], quote=True)}" title="{html.escape(posted_label, quote=True)}">'
         f'{html.escape(posted_date)}</time></span>'
         f'</h2>'
@@ -1371,7 +1488,7 @@ def boss_result_text(record: dict, lang: str) -> str:
 
 def render_boss_card(record: dict, lang: str, is_first: bool) -> str:
     S = STRINGS[lang]
-    boss_name = BOSSES[record["boss"]]
+    display_name = boss_name(record["boss"], lang)
     level = record["tatari_level"]
     cells_html = []
     for r, row in enumerate(record["board"], 1):
@@ -1390,7 +1507,7 @@ def render_boss_card(record: dict, lang: str, is_first: bool) -> str:
     posted_date = format_posted_date(record["posted_at"], lang)
     posted_label = S["posted_on"].format(date=posted_date)
     level_title = html.escape(S["boss_level_title"].format(level=level), quote=True)
-    board_aria = html.escape(S["boss_board_aria"].format(boss=boss_name, level=level), quote=True)
+    board_aria = html.escape(S["boss_board_aria"].format(boss=display_name, level=level), quote=True)
     return (
         f'<article class="stage boss-card" id="{record["card_id"]}" data-boss="{record["boss"]}" '
         f'data-mode="{record["mode"]}" data-level="{level}" data-formation-id="{record["source_message_id"]}" '
@@ -1417,7 +1534,7 @@ def render_boss_tabs(lang: str, current: str | None) -> str:
         f'<a class="dojo-tab boss-tab dojo-{BOSS_ELEMENTS[slug]}" href="{page_path(lang, "boss", slug)}"'
         + (' aria-current="page"' if slug == current else '')
         + f'>{html.escape(name)}</a>'
-        for slug, name in BOSSES.items())
+        for slug, name in ((s, boss_name(s, lang)) for s in BOSSES))
     return f'<nav class="dojo-tabs boss-tabs" aria-label="{html.escape(STRINGS[lang]["boss_heading"], quote=True)}">{tabs}</nav>'
 
 
@@ -1429,7 +1546,7 @@ def render_boss_grid(lang: str, boss_stats: dict) -> str:
         f'<span class="chapter-count">'
         + "".join(f'<span>{html.escape(part)}</span>' for part in boss_count_text(lang, boss_stats[slug]).split(" · "))
         + '</span></a></li>'
-        for slug, name in BOSSES.items())
+        for slug, name in ((s, boss_name(s, lang)) for s in BOSSES))
     return f'<ul class="chapter-grid boss-grid" aria-label="{heading}">{items}</ul>'
 
 
@@ -1445,6 +1562,45 @@ def render_boss_main(lang: str, slug: str, records: list[dict]) -> str:
     cards = "".join(render_boss_card(record, lang, index == 0) for index, record in enumerate(records))
     return (render_boss_tabs(lang, slug) + render_boss_intro(lang)
             + f'<div class="cards-grid boss-cards">{cards}</div>')
+
+
+def render_goldrush_card(record: dict, lang: str, is_first: bool) -> str:
+    S = STRINGS[lang]
+    name = S["goldrush_variants"][record["variant"]]
+    cells_html = []
+    for r, row in enumerate(record["board"], 1):
+        for c, key in enumerate(row, 1):
+            if key:
+                unit = unit_record(key, r, c)
+                label = f'{unit["name"]} · T{unit["tier"]} · ' + S["row_col"].format(row=r, column=c)
+                loading_attr = "" if is_first else ' loading="lazy"'
+                cells_html.append(
+                    f'<div class="cell occupied" title="{html.escape(label)}">'
+                    f'<img src="/sprites/{key}.png" alt="{html.escape(label)}" width="200" height="200" '
+                    f'decoding="async" draggable="false"{loading_attr}></div>')
+            else:
+                cells_html.append(f'<div class="cell" aria-label="{html.escape(S["empty_cell"].format(row=r, column=c))}"></div>')
+    url = html.escape(record["source_message_url"], quote=True)
+    posted_date = format_posted_date(record["posted_at"], lang)
+    posted_label = S["posted_on"].format(date=posted_date)
+    board_aria = html.escape(S["goldrush_board_aria"].format(name=name), quote=True)
+    return (
+        f'<article class="stage goldrush-card" id="gold-rush-{record["variant"]}" data-variant="{record["variant"]}" '
+        f'data-formation-id="{record["source_message_id"]}" data-posted-at="{html.escape(record["posted_at"], quote=True)}">'
+        f'<h3 class="stage-title"><a href="{url}" target="_blank" rel="noopener noreferrer" '
+        f'title="{html.escape(S["goldrush_link_title"], quote=True)}">{html.escape(name)}</a>'
+        f'<span class="card-meta"><time class="posted" datetime="{html.escape(record["posted_at"], quote=True)}" '
+        f'title="{html.escape(posted_label, quote=True)}">{html.escape(posted_date)}</time></span></h3>'
+        f'<p class="poster">{S["posted_by"]} <a href="{url}" target="_blank" rel="noopener noreferrer">'
+        f'{html.escape(record["display_name"])}</a></p>'
+        f'<p class="goldrush-note">{html.escape(S["goldrush_notes"][record["variant"]])}</p>'
+        f'<div class="board" role="group" aria-label="{board_aria}">{"".join(cells_html)}</div></article>')
+
+
+def render_goldrush_main(lang: str, records: list[dict]) -> str:
+    cards = "".join(render_goldrush_card(record, lang, index == 0) for index, record in enumerate(records))
+    return (f'<p class="boss-intro">{html.escape(STRINGS[lang]["goldrush_intro"])}</p>'
+            f'<div class="cards-grid boss-cards goldrush-cards">{cards}</div>')
 
 
 def render_privacy_main(lang: str) -> str:
@@ -1646,7 +1802,7 @@ def build() -> None:
             group = groups.setdefault((chapter, block, alternative, formations[-1]["formation_hash"]), {
                 "chapter": chapter, "formation_id": formation_id, "alternative": alternative,
                 "board": board, "numbers": [], "source": source, "levels": set(),
-                "posters": {}, "level_notes": [], "source_ids": [], "posted_at": [],
+                "posters": {}, "level_notes": [], "level_parts": [], "source_ids": [], "posted_at": [],
                 "formation_hash": formations[-1]["formation_hash"],
             })
             group["numbers"].extend(numbers)
@@ -1654,6 +1810,7 @@ def build() -> None:
             group["posted_at"].append(source["posted_at"])
             group["levels"].add(level)
             group["posters"].setdefault(source["display_name"], source["source_message_url"])
+            group["level_parts"].append((stage_label(numbers, chapter), level))
             group["level_notes"].append(f"{stage_label(numbers, chapter)}: Tatari Lv.{level if level is not None else ' Unknown'}" + level_observation)
             if needs_review or range_check:
                 group["level_notes"].append(reviewed["notes"])
@@ -1695,6 +1852,7 @@ def build() -> None:
             for name, url in group["posters"].items():
                 previous["posters"].setdefault(name, url)
             previous["level_notes"].extend(group["level_notes"])
+            previous["level_parts"].extend(group["level_parts"])
             continue
         merged_groups.append(group)
     ordered_groups = merged_groups
@@ -1937,12 +2095,31 @@ def build() -> None:
                          "level_max": records[-1]["tatari_level"]}
                   for slug, records in boss_records.items()}
 
+
+    # Gold Rush lineups: 5×5 planner boards with unique families, one card per guide variant.
+    goldrush_records: list[dict] = []
+    for record in GOLDRUSH_REVIEWED:
+        mid, board = record["source_message_id"], record["board"]
+        assert record["variant"] in GOLDRUSH_VARIANTS, mid
+        assert len(board) == 5 and all(len(row) == 5 for row in board), mid
+        lineup = [unit_record(key, r, c) for r, row in enumerate(board, 1) for c, key in enumerate(row, 1) if key]
+        assert 1 <= len(lineup) <= 15, (mid, len(lineup))
+        families = Counter(unit["family_id"] for unit in lineup)
+        assert all(count == 1 for count in families.values()), (mid, families)
+        if not record.get("selected_for_website", True):
+            continue
+        for unit in lineup:
+            sprites.setdefault(unit["form_id"], sprite_path(unit["form_id"]))
+        goldrush_records.append(record)
+    goldrush_records.sort(key=lambda r: GOLDRUSH_VARIANTS.index(r["variant"]))
+    assert [r["variant"] for r in goldrush_records] == list(GOLDRUSH_VARIANTS), "One Gold Rush card per variant"
+
     template = (ROOT / "page-template.html").read_text()
     site = ROOT / "site"
     # Chapter pages are static (crawlable without JS); each chapter's sprites are separate
     # files so visitors download only what a chapter's cards reference.
     shutil.rmtree(site / "chapters", ignore_errors=True)
-    for generated in ("sprites", "chapter", "dojo", "boss", "og", *(lang_prefix(l).lstrip("/") for l in LANGS if lang_prefix(l))):
+    for generated in ("sprites", "chapter", "dojo", "boss", "gold-rush", "og", *(lang_prefix(l).lstrip("/") for l in LANGS if lang_prefix(l))):
         shutil.rmtree(site / generated, ignore_errors=True)
     (site / "sprites").mkdir(parents=True)
     (site / "chapter").mkdir(parents=True)
@@ -2067,7 +2244,7 @@ def build() -> None:
         boss_dir = lang_dir(site, lang) / "boss"
         boss_dir.mkdir(parents=True, exist_ok=True)
         (boss_dir / "index.html").write_text(page)
-        for slug, name in BOSSES.items():
+        for slug, name in ((s, boss_name(s, lang)) for s in BOSSES):
             stats = boss_stats[slug]
             breadcrumb = jsonld_script({
                 "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -2089,6 +2266,28 @@ def build() -> None:
             )
             (boss_dir / slug).mkdir(parents=True, exist_ok=True)
             (boss_dir / slug / "index.html").write_text(page)
+
+    render_og_image(site / "og" / "gold-rush.png", "Gold Rush", "Clash of Critters Formations",
+                     f"{len(goldrush_records)} lineups")
+    for lang in LANGS:
+        strings = STRINGS[lang]
+        breadcrumb = jsonld_script({
+            "@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": strings["breadcrumb_home"], "item": SITE_URL + page_path(lang, "home")},
+                {"@type": "ListItem", "position": 2, "name": strings["goldrush_heading"], "item": SITE_URL + page_path(lang, "goldrush")},
+            ],
+        })
+        page = render_shell(
+            template, lang, "goldrush",
+            title=strings["goldrush_title"], description=strings["goldrush_description"],
+            canonical_path=page_path(lang, "goldrush"), h1=strings["goldrush_h1"],
+            main_content=render_goldrush_main(lang, goldrush_records),
+            og_image_path="og/gold-rush.png", og_image_alt=strings["og_alt_goldrush"], jsonld_scripts=[breadcrumb],
+        )
+        goldrush_dir = lang_dir(site, lang) / "gold-rush"
+        goldrush_dir.mkdir(parents=True, exist_ok=True)
+        (goldrush_dir / "index.html").write_text(page)
 
     for lang in LANGS:
         strings = STRINGS[lang]
@@ -2138,6 +2337,7 @@ def build() -> None:
                      if dojo_stats[element]["cards"] for lang in LANGS]
     sitemap_urls += [sitemap_entry(lang, "boss_index") for lang in LANGS]
     sitemap_urls += [sitemap_entry(lang, "boss", slug) for slug in BOSSES for lang in LANGS]
+    sitemap_urls += [sitemap_entry(lang, "goldrush") for lang in LANGS]
     sitemap_urls += [sitemap_entry(lang, "privacy") for lang in LANGS]
     sitemap_urls += [sitemap_entry(lang, "updates") for lang in LANGS]
     sitemap_xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'

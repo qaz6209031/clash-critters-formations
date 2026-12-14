@@ -1,0 +1,149 @@
+[
+ {
+  "source_message_id": "1577563149043900469",
+  "source_message_url": "https://discord.com/channels/1343763804349267989/1577562829219963020/1577563149043900469",
+  "source_thread": "How to Get Gold Rush MVP as a Dolphin (3 MVPs in 4 Gold Rushes)",
+  "channel_id": "1577562829219963020",
+  "display_name": "jAred",
+  "capture_type": "planner_screenshot",
+  "selected_for_website": true,
+  "posted_at": "2026-12-02T05:52:44.438Z",
+  "variant": "popular",
+  "board": [
+   [
+    "donscarab",
+    null,
+    null,
+    null,
+    "rockong"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "terracrawler",
+    null,
+    null,
+    "glimmerwing",
+    "pyrodaemon"
+   ],
+   [
+    "rockshell",
+    "frostluna",
+    "morphanessa",
+    "phantifox",
+    "hothog"
+   ],
+   [
+    "seaswirl",
+    "frugantuan",
+    "tideon",
+    "zenscarab",
+    "magnedart"
+   ]
+  ],
+  "notes": "The guide's \"popular formation\": what most players run. The author notes the T4 monkey (Rockong) can be a T4 mantis instead. Tiers read from the T3/T4 labels in the planner screenshot; all 15 cells checked against catalog sprites (December 12, 2026)."
+ },
+ {
+  "source_message_id": "1577563231059316897",
+  "source_message_url": "https://discord.com/channels/1343763804349267989/1577562829219963020/1577563231059316897",
+  "source_thread": "How to Get Gold Rush MVP as a Dolphin (3 MVPs in 4 Gold Rushes)",
+  "channel_id": "1577562829219963020",
+  "display_name": "jAred",
+  "capture_type": "planner_screenshot",
+  "selected_for_website": true,
+  "posted_at": "2026-12-02T05:53:03.992Z",
+  "variant": "core",
+  "board": [
+   [
+    "beetleknight",
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    "luminastra",
+    "pyrodaemon"
+   ],
+   [
+    "terraton",
+    "frostluna",
+    "morphanessa",
+    null,
+    "searhog"
+   ],
+   [
+    "sealord",
+    null,
+    null,
+    null,
+    "magnedart"
+   ]
+  ],
+  "notes": "The guide's \"skeleton formation\": the 9 units the author says should not change. The author adds a T4 mantis or monkey in the top-right corner, says a crab can replace the spider and a unicorn the fox, and calls the back row flexible (for example the Cheerling line + Tideon + one flex unit). All 9 units are T4 in the planner screenshot (December 12, 2026)."
+ },
+ {
+  "source_message_id": "1577563326756687922",
+  "source_message_url": "https://discord.com/channels/1343763804349267989/1577562829219963020/1577563326756687922",
+  "source_thread": "How to Get Gold Rush MVP as a Dolphin (3 MVPs in 4 Gold Rushes)",
+  "channel_id": "1577562829219963020",
+  "display_name": "jAred",
+  "capture_type": "planner_screenshot",
+  "selected_for_website": true,
+  "posted_at": "2026-12-02T05:53:26.808Z",
+  "variant": "author",
+  "board": [
+   [
+    "donscarab",
+    null,
+    null,
+    null,
+    "orchitoria"
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "terracrawler",
+    null,
+    "umbraveil",
+    "glimmerwing",
+    "pyrodaemon"
+   ],
+   [
+    "rockshell",
+    "frostluna",
+    "morphanessa",
+    "phantifox",
+    "hothog"
+   ],
+   [
+    "seaswirl",
+    null,
+    "cheerspring",
+    "hypnostrix",
+    "magnedart"
+   ]
+  ],
+  "notes": "The author's own formation: about 35 kills per attack on mirages and unclaimed tiles, and about 1450 kills from a 12- or 30-player rally the author starts. Tiers read from the planner labels; all 15 cells checked against catalog sprites (December 12, 2026)."
+ }
+]
